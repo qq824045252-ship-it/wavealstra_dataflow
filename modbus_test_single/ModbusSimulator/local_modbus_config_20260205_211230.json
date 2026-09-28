@@ -1,0 +1,3055 @@
+{
+  "production_lines": {
+    "CP5_1#": {
+      "name": "CP5_1#",
+      "ip": "127.0.0.1",
+      "port": 5020,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "每包序号",
+          "address": 43001,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "initial_value": "1",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43002,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43003,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装别",
+          "address": 43004,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43005,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装重量",
+          "address": 43006,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数",
+          "address": 43007,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 18000.0,
+          "max_value": 22000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量选择",
+          "address": 43008,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1900.0,
+          "max_value": 2100.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包材零用量",
+          "address": 43009,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "LOT",
+          "address": 43010,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1234567AB",
+            "2234567CD",
+            "3234567EF",
+            "4234567GH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "SILO",
+          "address": 43020,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T19",
+            "T20",
+            "T21",
+            "T22"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "品级",
+          "address": 43030,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1200DPH",
+            "1000DPH",
+            "1500DPH",
+            "2000DPH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "保税/完税",
+          "address": 43040,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "ws",
+            "bs"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装内容说明",
+          "address": 43050,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "WDSPL",
+            "ASSPL",
+            "BSSPL",
+            "CDSPL"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包供应商",
+          "address": 43060,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "套袋工",
+          "address": 43070,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "扎口工",
+          "address": 43080,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "叉车工",
+          "address": 43090,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "监督人",
+          "address": 43100,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "值班主管",
+          "address": 43110,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "异常/无异常",
+          "address": 43120,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "N",
+            "Y"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备注",
+          "address": 43130,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "0",
+            "0"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包规格",
+          "address": 43140,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T1",
+            "T2"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量",
+          "address": 43150,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数触发",
+          "address": 43160,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "复称值",
+          "address": 43180,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1950.0,
+          "max_value": 2050.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "CP5_2#": {
+      "name": "CP5_2#",
+      "ip": "127.0.0.1",
+      "port": 5021,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "每包序号",
+          "address": 43001,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "initial_value": "1",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43002,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43003,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装别",
+          "address": 43004,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43005,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装重量",
+          "address": 43006,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数",
+          "address": 43007,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 18000.0,
+          "max_value": 22000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量选择",
+          "address": 43008,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1900.0,
+          "max_value": 2100.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包材零用量",
+          "address": 43009,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "LOT",
+          "address": 43010,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1234567AB",
+            "2234567CD",
+            "3234567EF",
+            "4234567GH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "SILO",
+          "address": 43020,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T19",
+            "T20",
+            "T21",
+            "T22"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "品级",
+          "address": 43030,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1200DPH",
+            "1000DPH",
+            "1500DPH",
+            "2000DPH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "保税/完税",
+          "address": 43040,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "ws",
+            "bs"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装内容说明",
+          "address": 43050,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "WDSPL",
+            "ASSPL",
+            "BSSPL",
+            "CDSPL"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包供应商",
+          "address": 43060,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "套袋工",
+          "address": 43070,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "扎口工",
+          "address": 43080,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "叉车工",
+          "address": 43090,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "监督人",
+          "address": 43100,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "值班主管",
+          "address": 43110,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "异常/无异常",
+          "address": 43120,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "N",
+            "Y"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备注",
+          "address": 43130,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "0",
+            "0"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包规格",
+          "address": 43140,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量",
+          "address": 43150,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数触发",
+          "address": 43160,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "复称值",
+          "address": 40180,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1990.0,
+          "max_value": 2010.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "CP5_3#": {
+      "name": "CP5_3#",
+      "ip": "127.0.0.1",
+      "port": 5022,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "每包序号",
+          "address": 43001,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "initial_value": "1",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43002,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43003,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装别",
+          "address": 43004,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43005,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装重量",
+          "address": 43006,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数",
+          "address": 43007,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 18000.0,
+          "max_value": 22000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量选择",
+          "address": 43008,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1900.0,
+          "max_value": 2100.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包材零用量",
+          "address": 43009,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "LOT",
+          "address": 43010,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1234567AB",
+            "2234567CD",
+            "3234567EF",
+            "4234567GH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "SILO",
+          "address": 43020,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T19",
+            "T20",
+            "T21",
+            "T22"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "品级",
+          "address": 43030,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1200DPH",
+            "1000DPH",
+            "1500DPH",
+            "2000DPH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "保税/完税",
+          "address": 43040,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "ws",
+            "bs"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装内容说明",
+          "address": 43050,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "WDSPL",
+            "ASSPL",
+            "BSSPL",
+            "CDSPL"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包供应商",
+          "address": 43060,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "套袋工",
+          "address": 43070,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "扎口工",
+          "address": 43080,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "叉车工",
+          "address": 43090,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "监督人",
+          "address": 43100,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "值班主管",
+          "address": 43110,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "异常/无异常",
+          "address": 43120,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "N",
+            "Y"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备注",
+          "address": 43130,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "0",
+            "0"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包规格",
+          "address": 43140,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量",
+          "address": 43150,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数触发",
+          "address": 43160,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "复称值",
+          "address": 40180,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1985.0,
+          "max_value": 2015.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "CP3": {
+      "name": "CP3",
+      "ip": "127.0.0.1",
+      "port": 5023,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "每包序号",
+          "address": 43001,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "initial_value": "1",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43002,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43003,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装别",
+          "address": 43004,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43005,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装重量",
+          "address": 43006,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数",
+          "address": 43007,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 18000.0,
+          "max_value": 22000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量选择",
+          "address": 43008,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1900.0,
+          "max_value": 2100.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包材零用量",
+          "address": 43009,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "LOT",
+          "address": 43010,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1234567AB",
+            "2234567CD",
+            "3234567EF",
+            "4234567GH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "SILO",
+          "address": 43020,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T19",
+            "T20",
+            "T21",
+            "T22"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "品级",
+          "address": 43030,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1200DPH",
+            "1000DPH",
+            "1500DPH",
+            "2000DPH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "保税/完税",
+          "address": 43040,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "ws",
+            "bs"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装内容说明",
+          "address": 43050,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "WDSPL",
+            "ASSPL",
+            "BSSPL",
+            "CDSPL"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包供应商",
+          "address": 43060,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "套袋工",
+          "address": 43070,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "扎口工",
+          "address": 43080,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "叉车工",
+          "address": 43090,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "监督人",
+          "address": 43100,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "值班主管",
+          "address": 43110,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "异常/无异常",
+          "address": 43120,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "N",
+            "Y"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备注",
+          "address": 43130,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "0",
+            "0"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包规格",
+          "address": 43140,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量",
+          "address": 43150,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数触发",
+          "address": 43160,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "复称值",
+          "address": 40180,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1980.0,
+          "max_value": 2020.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "SSP1#": {
+      "name": "SSP1#",
+      "ip": "127.0.0.1",
+      "port": 5024,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "每包序号",
+          "address": 43001,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "initial_value": "1",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43002,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43003,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装别",
+          "address": 43004,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43005,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装重量",
+          "address": 43006,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数",
+          "address": 43007,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 18000.0,
+          "max_value": 22000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量选择",
+          "address": 43008,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1900.0,
+          "max_value": 2100.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包材零用量",
+          "address": 43009,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "LOT",
+          "address": 43010,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1234567AB",
+            "2234567CD",
+            "3234567EF",
+            "4234567GH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "SILO",
+          "address": 43020,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T19",
+            "T20",
+            "T21",
+            "T22"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "品级",
+          "address": 43030,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1200DPH",
+            "1000DPH",
+            "1500DPH",
+            "2000DPH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "保税/完税",
+          "address": 43040,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "ws",
+            "bs"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装内容说明",
+          "address": 43050,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "WDSPL",
+            "ASSPL",
+            "BSSPL",
+            "CDSPL"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包供应商",
+          "address": 43060,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "套袋工",
+          "address": 43070,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "扎口工",
+          "address": 43080,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "叉车工",
+          "address": 43090,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "监督人",
+          "address": 43100,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "值班主管",
+          "address": 43110,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "异常/无异常",
+          "address": 43120,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "N",
+            "Y"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备注",
+          "address": 43130,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "0",
+            "0"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包规格",
+          "address": 43140,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量",
+          "address": 43150,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数触发",
+          "address": 43160,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "复称值",
+          "address": 40180,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1960.0,
+          "max_value": 2040.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "SSP2#": {
+      "name": "SSP2#",
+      "ip": "127.0.0.1",
+      "port": 5025,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "每包序号",
+          "address": 43001,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "initial_value": "1",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43002,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43003,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装别",
+          "address": 43004,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备用",
+          "address": 43005,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装重量",
+          "address": 43006,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 19000.0,
+          "max_value": 21000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数",
+          "address": 43007,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 18000.0,
+          "max_value": 22000.0,
+          "initial_value": "20000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量选择",
+          "address": 43008,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1900.0,
+          "max_value": 2100.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包材零用量",
+          "address": 43009,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "LOT",
+          "address": 43010,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1234567AB",
+            "2234567CD",
+            "3234567EF",
+            "4234567GH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "SILO",
+          "address": 43020,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T19",
+            "T20",
+            "T21",
+            "T22"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "品级",
+          "address": 43030,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1200DPH",
+            "1000DPH",
+            "1500DPH",
+            "2000DPH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "保税/完税",
+          "address": 43040,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "ws",
+            "bs"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装内容说明",
+          "address": 43050,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "WDSPL",
+            "ASSPL",
+            "BSSPL",
+            "CDSPL"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包供应商",
+          "address": 43060,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "套袋工",
+          "address": 43070,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "扎口工",
+          "address": 43080,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "叉车工",
+          "address": 43090,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "监督人",
+          "address": 43100,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "值班主管",
+          "address": 43110,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "异常/无异常",
+          "address": 43120,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "N",
+            "Y"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备注",
+          "address": 43130,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "0",
+            "0"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "太空包规格",
+          "address": 43140,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量",
+          "address": 43150,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数触发",
+          "address": 43160,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "复称值",
+          "address": 40180,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1975.0,
+          "max_value": 2025.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "PBP": {
+      "name": "PBP",
+      "ip": "127.0.0.1",
+      "port": 5026,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "每包序号",
+          "address": 43001,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "initial_value": "1",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        },
+        {
+          "name": "包材领用量",
+          "address": 43002,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装别",
+          "address": 43003,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 25.0,
+          "max_value": 25.0,
+          "initial_value": "25",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "实际重量",
+          "address": 43005,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 24.0,
+          "max_value": 26.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "零装数",
+          "address": 43007,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 25.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "合计",
+          "address": 43009,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 10000.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板类型",
+          "address": 43011,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 1800.0,
+          "max_value": 2200.0,
+          "initial_value": "2000",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板用量",
+          "address": 43013,
+          "data_type": "32位浮点数",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "1234567AB",
+            "2234567CD",
+            "3234567EF",
+            "4234567GH"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "规格号",
+          "address": 43020,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "T19",
+            "T20",
+            "T21",
+            "T22"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "纸袋供应商",
+          "address": 43030,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A2"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "纸袋规格",
+          "address": 43040,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A3"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "保税B/完税W",
+          "address": 43050,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装人",
+          "address": 43060,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "监督人",
+          "address": 43070,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "值班主管",
+          "address": 43080,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "Y异常/N无异常",
+          "address": 43090,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "N",
+            "Y"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "THF": {
+      "name": "THF",
+      "ip": "127.0.0.1",
+      "port": 5027,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "Lot No",
+          "address": 40039,
+          "data_type": "字符串",
+          "length": 10,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "TEGEa1",
+            "TEGEb2"
+          ],
+          "update_mode": "顺序",
+          "refresh_rate": 50.0
+        },
+        {
+          "name": "灌充静电值",
+          "address": 40045,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 60.0,
+          "max_value": 70.0,
+          "initial_value": "65",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装机设定值",
+          "address": 40013,
+          "data_type": "32位整数",
+          "length": 1,
+          "min_value": 175.0,
+          "max_value": 185.0,
+          "initial_value": "175",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装桶重量",
+          "address": 40015,
+          "data_type": "32位整数",
+          "length": 1,
+          "min_value": 99.0,
+          "max_value": 101.0,
+          "initial_value": "100",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装机测试值1",
+          "address": 40017,
+          "data_type": "32位整数",
+          "length": 1,
+          "min_value": 175.0,
+          "max_value": 185.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装机测试值2",
+          "address": 40019,
+          "data_type": "32位整数",
+          "length": 1,
+          "min_value": 175.0,
+          "max_value": 185.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装机测试值C3",
+          "address": 40021,
+          "data_type": "32位整数",
+          "length": 1,
+          "min_value": 175.0,
+          "max_value": 185.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装机测试值4",
+          "address": 40023,
+          "data_type": "32位整数",
+          "length": 1,
+          "min_value": 175.0,
+          "max_value": 185.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "磅秤量测",
+          "address": 40047,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 230.0,
+          "max_value": 270.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "铁桶（外观是否有油污、变形等）",
+          "address": 40049,
+          "data_type": "字符串",
+          "length": 4,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "B"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "栈板是否符合规格要求",
+          "address": 40051,
+          "data_type": "字符串",
+          "length": 4,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "A"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "开盖时检查内部是否有锈蚀",
+          "address": 40053,
+          "data_type": "字符串",
+          "length": 4,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "C"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "包装人",
+          "address": 40055,
+          "data_type": "字符串",
+          "length": 4,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "D"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "备注",
+          "address": 40057,
+          "data_type": "字符串",
+          "length": 4,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [
+            "E"
+          ],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "完成信号",
+          "address": 40037,
+          "data_type": "32位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 1.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        }
+      ]
+    },
+    "PBP2": {
+      "name": "PBP2",
+      "ip": "127.0.0.1",
+      "port": 5028,
+      "slave_id": 1,
+      "enabled": true,
+      "refresh_rate": 5.0,
+      "registers": [
+        {
+          "name": "纸袋实际重量1",
+          "address": 40001,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "纸袋实际重量2",
+          "address": 40003,
+          "data_type": "32位浮点数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "纸袋1完成",
+          "address": 40005,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "纸袋2完成",
+          "address": 40006,
+          "data_type": "布尔量",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "随机",
+          "refresh_rate": null
+        },
+        {
+          "name": "序号",
+          "address": 40007,
+          "data_type": "16位整数",
+          "length": 1,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "initial_value": "0",
+          "description": "",
+          "string_options": [],
+          "update_mode": "顺序",
+          "refresh_rate": null
+        }
+      ]
+    }
+  },
+  "backup_info": {
+    "last_backup": "2026-02-05 21:14:33",
+    "config_version": "1.0"
+  }
+}

@@ -1,0 +1,38 @@
+groups:
+- name: modbus_alerts
+  rules:
+  - alert: DataBufferHigh
+    expr: modbus_data_buffer_size > 800
+    for: 1m
+    labels:
+      severity: warning
+    annotations:
+      summary: "Modbus数据缓冲区过高"
+      description: "数据缓冲区大小当前为 {{ $value }}，超过阈值 800"
+  
+  - alert: DataBufferCritical
+    expr: modbus_data_buffer_size > 950
+    for: 30s
+    labels:
+      severity: critical
+    annotations:
+      summary: "Modbus数据缓冲区严重过高"
+      description: "数据缓冲区大小当前为 {{ $value }}，超过临界值 950，可能导致数据丢失"
+  
+  - alert: CollectionErrorsHigh
+    expr: rate(modbus_device_read_errors_total[5m]) > 0.1
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: "Modbus采集错误率过高"
+      description: "设备读取错误率在过去5分钟内为 {{ $value }}"
+  
+  - alert: SlowCollection
+    expr: modbus_collection_duration_seconds_avg > 0.5
+    for: 3m
+    labels:
+      severity: warning
+    annotations:
+      summary: "Modbus采集速度过慢"
+      description: "平均采集耗时 {{ $value }}s，超过阈值"

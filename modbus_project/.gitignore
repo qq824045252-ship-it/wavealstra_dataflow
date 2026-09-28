@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+pyvenv.cfg
+
+# Build / Distribution
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / Temp
+*.log
+logs/
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Coverage / Test
+htmlcov/
+.coverage
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Rust
+target/
+Cargo.lock
+*.rs.bk
+
+# Project-specific
+.codebuddy/
+
+# Screenshots / build artifacts (not committed)
+_ui_shots/
+build_new/
+dist_new/
+*.__memtest_bak

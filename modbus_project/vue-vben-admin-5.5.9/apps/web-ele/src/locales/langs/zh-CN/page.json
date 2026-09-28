@@ -1,0 +1,38 @@
+{
+  "auth": {
+    "login": "登录",
+    "register": "注册",
+    "codeLogin": "验证码登录",
+    "qrcodeLogin": "二维码登录",
+    "forgetPassword": "忘记密码"
+  },
+  "dashboard": {
+    "title": "概览",
+    "analytics": "分析页",
+    "workspace": "工作台",
+    "overview": "系统概览",
+    "systemHealth": "系统健康",
+    "performanceAnalysis": "性能分析",
+    "alertCenter": "告警中心"
+  },
+  "production": {
+    "title": "产线状态",
+    "spacePouch": "太空包",
+    "cp5_1": "CP5-1#",
+    "cp5_2": "CP5-2#",
+    "cp5_3": "CP5-3#",
+    "cp3": "CP3#",
+    "ssp1": "SSP1#",
+    "ssp2": "SSP2#",
+    "paperBag": "纸袋",
+    "pbp": "PBP",
+    "filling": "灌充",
+    "thf": "THF"
+  },
+  "analytics": {
+    "title": "数据分析",
+    "intelligentAnalysis": "智能分析",
+    "statisticsExport": "报表导出",
+    "dataStatistics": "数据统计"
+  }
+}

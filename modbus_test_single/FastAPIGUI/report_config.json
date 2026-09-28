@@ -1,0 +1,4523 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-04-02T14:40:40.479481",
+  "basic": {
+    "output_dirs": [
+      "reports",
+      "C:/Users/user/Documents/desktop/modbus_project/Fastapi/reports1",
+      "C:/Users/user/Documents/desktop/报表"
+    ],
+    "enable_csv": true,
+    "enable_pdf": true
+  },
+  "production_lines": [
+    "bbpm_1"
+  ],
+  "report_contents": {
+    "cp3": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "mbxh",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "silo",
+            "display": "SILO",
+            "is_float": false
+          },
+          {
+            "field": "pj",
+            "display": "品级",
+            "is_float": false
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO.",
+            "is_float": false
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)",
+            "is_float": false
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)",
+            "is_float": false
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商",
+            "is_float": false
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格",
+            "is_float": false
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量",
+            "is_float": false
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量",
+            "is_float": false
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税",
+            "is_float": false
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明",
+            "is_float": false
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工",
+            "is_float": false
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工",
+            "is_float": false
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工",
+            "is_float": false
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人",
+            "is_float": false
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "mbxh",
+            "display": "序号"
+          },
+          {
+            "field": "silo",
+            "display": "SILO"
+          },
+          {
+            "field": "pj",
+            "display": "品级"
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO."
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)"
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)"
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)"
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商"
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明"
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工"
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工"
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工"
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管"
+          }
+        ],
+        "charts": [
+          {
+            "type": "line",
+            "data": "bzzl_cn"
+          },
+          {
+            "type": "bar",
+            "data": "bzzl_cumulative"
+          }
+        ]
+      }
+    },
+    "cp5_1": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn",
+              "lzscf"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              },
+              {
+                "field": "lzscf",
+                "display": "零装数触发"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn",
+          "lzscf"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "mbxh",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "silo",
+            "display": "SILO",
+            "is_float": false
+          },
+          {
+            "field": "pj",
+            "display": "品级",
+            "is_float": false
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO.",
+            "is_float": false
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)",
+            "is_float": false
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)",
+            "is_float": false
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商",
+            "is_float": false
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格",
+            "is_float": false
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量",
+            "is_float": false
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量",
+            "is_float": false
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税",
+            "is_float": false
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明",
+            "is_float": false
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工",
+            "is_float": false
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工",
+            "is_float": false
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工",
+            "is_float": false
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人",
+            "is_float": false
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管",
+            "is_float": false
+          },
+          {
+            "field": "lzscf",
+            "display": "零装数触发",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn",
+              "lzscf"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              },
+              {
+                "field": "lzscf",
+                "display": "零装数触发"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn",
+          "lzscf"
+        ],
+        "calculations": [],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "mbxh",
+            "display": "序号"
+          },
+          {
+            "field": "silo",
+            "display": "SILO"
+          },
+          {
+            "field": "pj",
+            "display": "品级"
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO."
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)"
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)"
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)"
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商"
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明"
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工"
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工"
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工"
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管"
+          },
+          {
+            "field": "lzscf",
+            "display": "零装数触发"
+          }
+        ],
+        "charts": [
+          {
+            "type": "line",
+            "data": "bzzl_cn"
+          },
+          {
+            "type": "bar",
+            "data": "bzzl_cumulative"
+          }
+        ]
+      }
+    },
+    "cp5_2": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "mbxh",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "silo",
+            "display": "SILO",
+            "is_float": false
+          },
+          {
+            "field": "pj",
+            "display": "品级",
+            "is_float": false
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO.",
+            "is_float": false
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)",
+            "is_float": false
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)",
+            "is_float": false
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商",
+            "is_float": false
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格",
+            "is_float": false
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量",
+            "is_float": false
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量",
+            "is_float": false
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税",
+            "is_float": false
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明",
+            "is_float": false
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工",
+            "is_float": false
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工",
+            "is_float": false
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工",
+            "is_float": false
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人",
+            "is_float": false
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "mbxh",
+            "display": "序号"
+          },
+          {
+            "field": "silo",
+            "display": "SILO"
+          },
+          {
+            "field": "pj",
+            "display": "品级"
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO."
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)"
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)"
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)"
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商"
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明"
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工"
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工"
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工"
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管"
+          }
+        ],
+        "charts": [
+          {
+            "type": "line",
+            "data": "bzzl_cn"
+          },
+          {
+            "type": "bar",
+            "data": "bzzl_cumulative"
+          }
+        ]
+      }
+    },
+    "cp5_3": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "mbxh",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "silo",
+            "display": "SILO",
+            "is_float": false
+          },
+          {
+            "field": "pj",
+            "display": "品级",
+            "is_float": false
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO.",
+            "is_float": false
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)",
+            "is_float": false
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)",
+            "is_float": false
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商",
+            "is_float": false
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格",
+            "is_float": false
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量",
+            "is_float": false
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量",
+            "is_float": false
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税",
+            "is_float": false
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明",
+            "is_float": false
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工",
+            "is_float": false
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工",
+            "is_float": false
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工",
+            "is_float": false
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人",
+            "is_float": false
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "mbxh",
+            "display": "序号"
+          },
+          {
+            "field": "silo",
+            "display": "SILO"
+          },
+          {
+            "field": "pj",
+            "display": "品级"
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO."
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)"
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)"
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)"
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商"
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明"
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工"
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工"
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工"
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管"
+          }
+        ],
+        "charts": [
+          {
+            "type": "line",
+            "data": "bzzl_cn"
+          },
+          {
+            "type": "bar",
+            "data": "bzzl_cumulative"
+          }
+        ]
+      }
+    },
+    "ssp2": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "mbxh",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "silo",
+            "display": "SILO",
+            "is_float": false
+          },
+          {
+            "field": "pj",
+            "display": "品级",
+            "is_float": false
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO.",
+            "is_float": false
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)",
+            "is_float": false
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)",
+            "is_float": false
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商",
+            "is_float": false
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格",
+            "is_float": false
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量",
+            "is_float": false
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量",
+            "is_float": false
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税",
+            "is_float": false
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明",
+            "is_float": false
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工",
+            "is_float": false
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工",
+            "is_float": false
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工",
+            "is_float": false
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人",
+            "is_float": false
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb",
+              "bzzl",
+              "fcz",
+              "lzs",
+              "bzzl_cumulative",
+              "tkbgys",
+              "tkbgg",
+              "bclyl",
+              "zbyl",
+              "bsws",
+              "bznrsm",
+              "tdg",
+              "zkg",
+              "xcg",
+              "jdr",
+              "zbzg"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb",
+          "bzzl",
+          "fcz",
+          "lzs",
+          "bzzl_cumulative",
+          "tkbgys",
+          "tkbgg",
+          "bclyl",
+          "zbyl",
+          "bsws",
+          "bznrsm",
+          "tdg",
+          "zkg",
+          "xcg",
+          "jdr",
+          "zbzg"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "mbxh",
+            "display": "序号"
+          },
+          {
+            "field": "silo",
+            "display": "SILO"
+          },
+          {
+            "field": "pj",
+            "display": "品级"
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO."
+          },
+          {
+            "field": "bzb",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "bzzl",
+            "display": "包装重量(kg)"
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)"
+          },
+          {
+            "field": "lzs",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)"
+          },
+          {
+            "field": "tkbgys",
+            "display": "太空包供应商"
+          },
+          {
+            "field": "tkbgg",
+            "display": "太空包规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bznrsm",
+            "display": "包装内容说明"
+          },
+          {
+            "field": "tdg",
+            "display": "套袋工"
+          },
+          {
+            "field": "zkg",
+            "display": "扎口工"
+          },
+          {
+            "field": "xcg",
+            "display": "叉车工"
+          },
+          {
+            "field": "jdr",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg",
+            "display": "值班主管"
+          }
+        ]
+      }
+    },
+    "thf": {
+      "csv": {
+        "display_name": "罐充THF",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "wcxh_cumulative",
+              "lot",
+              "gcjdz",
+              "bzjsdz_cn",
+              "bztzl_cn",
+              "bzjcsz1_cn",
+              "bzjcsz2_cn",
+              "bzjcsz3_cn",
+              "bzjcsz4_cn",
+              "bclz",
+              "ttyw_cn",
+              "zbhg_cn",
+              "kgxs_cn",
+              "bbr_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "wcxh_cumulative",
+                "display": "序号"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "gcjdz",
+                "display": "灌冲静电值"
+              },
+              {
+                "field": "bzjsdz_cn",
+                "display": "包装机设定值(kg)"
+              },
+              {
+                "field": "bztzl_cn",
+                "display": "包装桶重量(kg)"
+              },
+              {
+                "field": "bzjcsz1_cn",
+                "display": "包装机测试值(kg)1#"
+              },
+              {
+                "field": "bzjcsz2_cn",
+                "display": "包装机测试值(kg)2#"
+              },
+              {
+                "field": "bzjcsz3_cn",
+                "display": "包装机测试值(kg)3#"
+              },
+              {
+                "field": "bzjcsz4_cn",
+                "display": "包装机测试值(kg)4#"
+              },
+              {
+                "field": "bclz",
+                "display": "磅秤量值(kg)"
+              },
+              {
+                "field": "ttyw_cn",
+                "display": "铁桶外观检查"
+              },
+              {
+                "field": "zbhg_cn",
+                "display": "栈板规格符合"
+              },
+              {
+                "field": "kgxs_cn",
+                "display": "内部锈蚀检查"
+              },
+              {
+                "field": "bbr_cn",
+                "display": "包装人"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "wcxh_cumulative",
+          "lot",
+          "gcjdz",
+          "bzjsdz_cn",
+          "bztzl_cn",
+          "bzjcsz1_cn",
+          "bzjcsz2_cn",
+          "bzjcsz3_cn",
+          "bzjcsz4_cn",
+          "bclz",
+          "ttyw_cn",
+          "zbhg_cn",
+          "kgxs_cn",
+          "bbr_cn"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "bclz"
+          },
+          {
+            "type": "bar",
+            "data": "gcjdz"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "wcxh_cumulative",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO.",
+            "is_float": false
+          },
+          {
+            "field": "gcjdz",
+            "display": "灌冲静电值",
+            "is_float": false
+          },
+          {
+            "field": "bzjsdz_cn",
+            "display": "包装机设定值(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bztzl_cn",
+            "display": "包装桶重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "bzjcsz1_cn",
+            "display": "包装机测试值(kg)1#",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "bzjcsz2_cn",
+            "display": "包装机测试值(kg)2#",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "bzjcsz3_cn",
+            "display": "包装机测试值(kg)3#",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "bzjcsz4_cn",
+            "display": "包装机测试值(kg)4#",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "bclz",
+            "display": "磅秤量值(kg)",
+            "is_float": false,
+            "decimals": 2
+          },
+          {
+            "field": "ttyw_cn",
+            "display": "铁桶外观检查",
+            "is_float": false
+          },
+          {
+            "field": "zbhg_cn",
+            "display": "栈板规格符合",
+            "is_float": false
+          },
+          {
+            "field": "kgxs_cn",
+            "display": "内部锈蚀检查",
+            "is_float": false
+          },
+          {
+            "field": "bbr_cn",
+            "display": "包装人",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "罐充THF",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "wcxh_cumulative",
+              "lot",
+              "gcjdz",
+              "bzjsdz_cn",
+              "bztzl_cn",
+              "bzjcsz1_cn",
+              "bzjcsz2_cn",
+              "bzjcsz3_cn",
+              "bzjcsz4_cn",
+              "bclz",
+              "ttyw_cn",
+              "zbhg_cn",
+              "kgxs_cn",
+              "bbr_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "wcxh_cumulative",
+                "display": "序号"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "gcjdz",
+                "display": "灌冲静电值"
+              },
+              {
+                "field": "bzjsdz_cn",
+                "display": "包装机设定值(kg)"
+              },
+              {
+                "field": "bztzl_cn",
+                "display": "包装桶重量(kg)"
+              },
+              {
+                "field": "bzjcsz1_cn",
+                "display": "包装机测试值(kg)1#"
+              },
+              {
+                "field": "bzjcsz2_cn",
+                "display": "包装机测试值(kg)2#"
+              },
+              {
+                "field": "bzjcsz3_cn",
+                "display": "包装机测试值(kg)3#"
+              },
+              {
+                "field": "bzjcsz4_cn",
+                "display": "包装机测试值(kg)4#"
+              },
+              {
+                "field": "bclz",
+                "display": "磅秤量值(kg)"
+              },
+              {
+                "field": "ttyw_cn",
+                "display": "铁桶外观检查"
+              },
+              {
+                "field": "zbhg_cn",
+                "display": "栈板规格符合"
+              },
+              {
+                "field": "kgxs_cn",
+                "display": "内部锈蚀检查"
+              },
+              {
+                "field": "bbr_cn",
+                "display": "包装人"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "wcxh_cumulative",
+          "lot",
+          "gcjdz",
+          "bzjsdz_cn",
+          "bztzl_cn",
+          "bzjcsz1_cn",
+          "bzjcsz2_cn",
+          "bzjcsz3_cn",
+          "bzjcsz4_cn",
+          "bclz",
+          "ttyw_cn",
+          "zbhg_cn",
+          "kgxs_cn",
+          "bbr_cn"
+        ],
+        "calculations": [],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "wcxh_cumulative",
+            "display": "序号"
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO."
+          },
+          {
+            "field": "gcjdz",
+            "display": "灌冲静电值"
+          },
+          {
+            "field": "bzjsdz_cn",
+            "display": "包装机设定值(kg)"
+          },
+          {
+            "field": "bztzl_cn",
+            "display": "包装桶重量(kg)"
+          },
+          {
+            "field": "bzjcsz1_cn",
+            "display": "包装机测试值(kg)1#"
+          },
+          {
+            "field": "bzjcsz2_cn",
+            "display": "包装机测试值(kg)2#"
+          },
+          {
+            "field": "bzjcsz3_cn",
+            "display": "包装机测试值(kg)3#"
+          },
+          {
+            "field": "bzjcsz4_cn",
+            "display": "包装机测试值(kg)4#"
+          },
+          {
+            "field": "bclz",
+            "display": "磅秤量值(kg)"
+          },
+          {
+            "field": "ttyw_cn",
+            "display": "铁桶外观检查"
+          },
+          {
+            "field": "zbhg_cn",
+            "display": "栈板规格符合"
+          },
+          {
+            "field": "kgxs_cn",
+            "display": "内部锈蚀检查"
+          },
+          {
+            "field": "bbr_cn",
+            "display": "包装人"
+          }
+        ],
+        "charts": [
+          {
+            "type": "line",
+            "data": "bclz"
+          },
+          {
+            "type": "bar",
+            "data": "gcjdz"
+          }
+        ]
+      }
+    },
+    "ssp1": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "mbxh",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "silo",
+            "display": "SILO",
+            "is_float": false
+          },
+          {
+            "field": "pj",
+            "display": "品级",
+            "is_float": false
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO.",
+            "is_float": false
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)",
+            "is_float": false
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)",
+            "is_float": false
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)",
+            "is_float": false
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商",
+            "is_float": false
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格",
+            "is_float": false
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量",
+            "is_float": false
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量",
+            "is_float": false
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税",
+            "is_float": false
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明",
+            "is_float": false
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工",
+            "is_float": false
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工",
+            "is_float": false
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工",
+            "is_float": false
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人",
+            "is_float": false
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "mbxh",
+              "silo",
+              "pj",
+              "lot",
+              "bzb_cn",
+              "bzzl_cn",
+              "fcz",
+              "lzs_cn",
+              "bzzl_cumulative",
+              "tkbgys_cn",
+              "tkbgg_cn",
+              "bclyl",
+              "zbyl",
+              "bsws_cn",
+              "bznrsm_cn",
+              "tdg_cn",
+              "zkg_cn",
+              "xcg_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "mbxh",
+                "display": "序号"
+              },
+              {
+                "field": "silo",
+                "display": "SILO"
+              },
+              {
+                "field": "pj",
+                "display": "品级"
+              },
+              {
+                "field": "lot",
+                "display": "LOT NO."
+              },
+              {
+                "field": "bzb_cn",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "bzzl_cn",
+                "display": "包装重量(kg)"
+              },
+              {
+                "field": "fcz",
+                "display": "复称值(kg)"
+              },
+              {
+                "field": "lzs_cn",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "bzzl_cumulative",
+                "display": "合计重量(kg)"
+              },
+              {
+                "field": "tkbgys_cn",
+                "display": "太空包供应商"
+              },
+              {
+                "field": "tkbgg_cn",
+                "display": "太空包规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bznrsm_cn",
+                "display": "包装内容说明"
+              },
+              {
+                "field": "tdg_cn",
+                "display": "套袋工"
+              },
+              {
+                "field": "zkg_cn",
+                "display": "扎口工"
+              },
+              {
+                "field": "xcg_cn",
+                "display": "叉车工"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "mbxh",
+          "silo",
+          "pj",
+          "lot",
+          "bzb_cn",
+          "bzzl_cn",
+          "fcz",
+          "lzs_cn",
+          "bzzl_cumulative",
+          "tkbgys_cn",
+          "tkbgg_cn",
+          "bclyl",
+          "zbyl",
+          "bsws_cn",
+          "bznrsm_cn",
+          "tdg_cn",
+          "zkg_cn",
+          "xcg_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "mbxh",
+            "display": "序号"
+          },
+          {
+            "field": "silo",
+            "display": "SILO"
+          },
+          {
+            "field": "pj",
+            "display": "品级"
+          },
+          {
+            "field": "lot",
+            "display": "LOT NO."
+          },
+          {
+            "field": "bzb_cn",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "bzzl_cn",
+            "display": "包装重量(kg)"
+          },
+          {
+            "field": "fcz",
+            "display": "复称值(kg)"
+          },
+          {
+            "field": "lzs_cn",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "bzzl_cumulative",
+            "display": "合计重量(kg)"
+          },
+          {
+            "field": "tkbgys_cn",
+            "display": "太空包供应商"
+          },
+          {
+            "field": "tkbgg_cn",
+            "display": "太空包规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bznrsm_cn",
+            "display": "包装内容说明"
+          },
+          {
+            "field": "tdg_cn",
+            "display": "套袋工"
+          },
+          {
+            "field": "zkg_cn",
+            "display": "扎口工"
+          },
+          {
+            "field": "xcg_cn",
+            "display": "叉车工"
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管"
+          }
+        ],
+        "charts": [
+          {
+            "type": "line",
+            "data": "bzzl_cn"
+          },
+          {
+            "type": "bar",
+            "data": "bzzl_cumulative"
+          }
+        ]
+      }
+    },
+    "pbp_merged": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "xh",
+              "ggh",
+              "bzb",
+              "zdsjzl1",
+              "zdsjzl2",
+              "lzs",
+              "ab_cumulative",
+              "zzgys",
+              "zzgg",
+              "bclyl",
+              "zblx",
+              "zbyl",
+              "bsws",
+              "bzr",
+              "jdr",
+              "zbzg"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "xh",
+                "display": "序号"
+              },
+              {
+                "field": "ggh",
+                "display": "规格号"
+              },
+              {
+                "field": "bzb",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "zdsjzl1",
+                "display": "A称实际重量(kg)"
+              },
+              {
+                "field": "zdsjzl2",
+                "display": "B称实际重量(kg)"
+              },
+              {
+                "field": "lzs",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "ab_cumulative",
+                "display": "合计质量(kg)"
+              },
+              {
+                "field": "zzgys",
+                "display": "纸袋供应商"
+              },
+              {
+                "field": "zzgg",
+                "display": "纸袋规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zblx",
+                "display": "栈板类型"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bzr",
+                "display": "包装人"
+              },
+              {
+                "field": "jdr",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "xh",
+          "ggh",
+          "bzb",
+          "zdsjzl1",
+          "zdsjzl2",
+          "lzs",
+          "ab_cumulative",
+          "zzgys",
+          "zzgg",
+          "bclyl",
+          "zblx",
+          "zbyl",
+          "bsws",
+          "bzr",
+          "jdr",
+          "zbzg"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "xh",
+            "display": "序号"
+          },
+          {
+            "field": "ggh",
+            "display": "规格号"
+          },
+          {
+            "field": "bzb",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "zdsjzl1",
+            "display": "A称实际重量(kg)"
+          },
+          {
+            "field": "zdsjzl2",
+            "display": "B称实际重量(kg)"
+          },
+          {
+            "field": "lzs",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "ab_cumulative",
+            "display": "合计质量(kg)"
+          },
+          {
+            "field": "zzgys",
+            "display": "纸袋供应商"
+          },
+          {
+            "field": "zzgg",
+            "display": "纸袋规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zblx",
+            "display": "栈板类型"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bzr",
+            "display": "包装人"
+          },
+          {
+            "field": "jdr",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg",
+            "display": "值班主管"
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "voltage",
+              "current",
+              "temperature"
+            ],
+            "calculations": []
+          }
+        ],
+        "columns": [
+          "voltage",
+          "current",
+          "temperature"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ]
+      }
+    },
+    "pbp": {
+      "csv": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "xh",
+              "ggh_cn",
+              "bzb",
+              "zdsjzl1",
+              "zdsjzl2",
+              "lzs",
+              "ab_cumulative",
+              "zzgys_cn",
+              "zzgg_cn",
+              "bclyl",
+              "zblx",
+              "zbyl",
+              "bsws_cn",
+              "bzr_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "xh",
+                "display": "序号"
+              },
+              {
+                "field": "ggh_cn",
+                "display": "规格号"
+              },
+              {
+                "field": "bzb",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "zdsjzl1",
+                "display": "A称实际重量(kg)"
+              },
+              {
+                "field": "zdsjzl2",
+                "display": "B称实际重量(kg)"
+              },
+              {
+                "field": "lzs",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "ab_cumulative",
+                "display": "合计质量(kg)"
+              },
+              {
+                "field": "zzgys_cn",
+                "display": "纸袋供应商"
+              },
+              {
+                "field": "zzgg_cn",
+                "display": "纸袋规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zblx",
+                "display": "栈板类型"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bzr_cn",
+                "display": "包装人"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "xh",
+          "ggh_cn",
+          "bzb",
+          "zdsjzl1",
+          "zdsjzl2",
+          "lzs",
+          "ab_cumulative",
+          "zzgys_cn",
+          "zzgg_cn",
+          "bclyl",
+          "zblx",
+          "zbyl",
+          "bsws_cn",
+          "bzr_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "charts": [
+          {
+            "type": "line",
+            "data": "voltage"
+          },
+          {
+            "type": "bar",
+            "data": "current"
+          }
+        ],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间",
+            "is_float": false
+          },
+          {
+            "field": "batch_id",
+            "display": "批号",
+            "is_float": false
+          },
+          {
+            "field": "xh",
+            "display": "序号",
+            "is_float": false
+          },
+          {
+            "field": "ggh_cn",
+            "display": "规格号",
+            "is_float": false
+          },
+          {
+            "field": "bzb",
+            "display": "包装别(kg)",
+            "is_float": false
+          },
+          {
+            "field": "zdsjzl1",
+            "display": "A称实际重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "zdsjzl2",
+            "display": "B称实际重量(kg)",
+            "is_float": true,
+            "decimals": 2
+          },
+          {
+            "field": "lzs",
+            "display": "零装数(kg)",
+            "is_float": false
+          },
+          {
+            "field": "ab_cumulative",
+            "display": "合计质量(kg)",
+            "is_float": false
+          },
+          {
+            "field": "zzgys_cn",
+            "display": "纸袋供应商",
+            "is_float": false
+          },
+          {
+            "field": "zzgg_cn",
+            "display": "纸袋规格",
+            "is_float": false
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量",
+            "is_float": false
+          },
+          {
+            "field": "zblx",
+            "display": "栈板类型",
+            "is_float": false
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量",
+            "is_float": false
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税",
+            "is_float": false
+          },
+          {
+            "field": "bzr_cn",
+            "display": "包装人",
+            "is_float": false
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人",
+            "is_float": false
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管",
+            "is_float": false
+          }
+        ]
+      },
+      "pdf": {
+        "display_name": "",
+        "include_summary": true,
+        "pages": [
+          {
+            "name": "第1页",
+            "columns": [
+              "ts",
+              "batch_id",
+              "xh",
+              "ggh_cn",
+              "bzb",
+              "zdsjzl1",
+              "zdsjzl2",
+              "lzs",
+              "ab_cumulative",
+              "zzgys_cn",
+              "zzgg_cn",
+              "bclyl",
+              "zblx",
+              "zbyl",
+              "bsws_cn",
+              "bzr_cn",
+              "jdr_cn",
+              "zbzg_cn"
+            ],
+            "calculations": [],
+            "column_names": [
+              {
+                "field": "ts",
+                "display": "日期时间"
+              },
+              {
+                "field": "batch_id",
+                "display": "批号"
+              },
+              {
+                "field": "xh",
+                "display": "序号"
+              },
+              {
+                "field": "ggh_cn",
+                "display": "规格号"
+              },
+              {
+                "field": "bzb",
+                "display": "包装别(kg)"
+              },
+              {
+                "field": "zdsjzl1",
+                "display": "A称实际重量(kg)"
+              },
+              {
+                "field": "zdsjzl2",
+                "display": "B称实际重量(kg)"
+              },
+              {
+                "field": "lzs",
+                "display": "零装数(kg)"
+              },
+              {
+                "field": "ab_cumulative",
+                "display": "合计质量(kg)"
+              },
+              {
+                "field": "zzgys_cn",
+                "display": "纸袋供应商"
+              },
+              {
+                "field": "zzgg_cn",
+                "display": "纸袋规格"
+              },
+              {
+                "field": "bclyl",
+                "display": "包材领用量"
+              },
+              {
+                "field": "zblx",
+                "display": "栈板类型"
+              },
+              {
+                "field": "zbyl",
+                "display": "栈板用量"
+              },
+              {
+                "field": "bsws_cn",
+                "display": "保税/完税"
+              },
+              {
+                "field": "bzr_cn",
+                "display": "包装人"
+              },
+              {
+                "field": "jdr_cn",
+                "display": "监督人"
+              },
+              {
+                "field": "zbzg_cn",
+                "display": "值班主管"
+              }
+            ]
+          }
+        ],
+        "columns": [
+          "ts",
+          "batch_id",
+          "xh",
+          "ggh_cn",
+          "bzb",
+          "zdsjzl1",
+          "zdsjzl2",
+          "lzs",
+          "ab_cumulative",
+          "zzgys_cn",
+          "zzgg_cn",
+          "bclyl",
+          "zblx",
+          "zbyl",
+          "bsws_cn",
+          "bzr_cn",
+          "jdr_cn",
+          "zbzg_cn"
+        ],
+        "calculations": [],
+        "column_names": [
+          {
+            "field": "ts",
+            "display": "日期时间"
+          },
+          {
+            "field": "batch_id",
+            "display": "批号"
+          },
+          {
+            "field": "xh",
+            "display": "序号"
+          },
+          {
+            "field": "ggh_cn",
+            "display": "规格号"
+          },
+          {
+            "field": "bzb",
+            "display": "包装别(kg)"
+          },
+          {
+            "field": "zdsjzl1",
+            "display": "A称实际重量(kg)"
+          },
+          {
+            "field": "zdsjzl2",
+            "display": "B称实际重量(kg)"
+          },
+          {
+            "field": "lzs",
+            "display": "零装数(kg)"
+          },
+          {
+            "field": "ab_cumulative",
+            "display": "合计质量(kg)"
+          },
+          {
+            "field": "zzgys_cn",
+            "display": "纸袋供应商"
+          },
+          {
+            "field": "zzgg_cn",
+            "display": "纸袋规格"
+          },
+          {
+            "field": "bclyl",
+            "display": "包材领用量"
+          },
+          {
+            "field": "zblx",
+            "display": "栈板类型"
+          },
+          {
+            "field": "zbyl",
+            "display": "栈板用量"
+          },
+          {
+            "field": "bsws_cn",
+            "display": "保税/完税"
+          },
+          {
+            "field": "bzr_cn",
+            "display": "包装人"
+          },
+          {
+            "field": "jdr_cn",
+            "display": "监督人"
+          },
+          {
+            "field": "zbzg_cn",
+            "display": "值班主管"
+          }
+        ],
+        "charts": [
+          {
+            "type": "line",
+            "data": "ab_cumulative"
+          },
+          {
+            "type": "bar",
+            "data": "zdsjzl1"
+          }
+        ]
+      }
+    }
+  },
+  "schedules": {
+    "daily": {
+      "enabled": true,
+      "hour": 23,
+      "minute": 59
+    },
+    "weekly": {
+      "enabled": true,
+      "day_of_week": 6,
+      "hour": 23,
+      "minute": 59
+    },
+    "monthly": {
+      "enabled": true,
+      "day": "last",
+      "hour": 23,
+      "minute": 59
+    },
+    "yearly": {
+      "enabled": true,
+      "month": 12,
+      "day": 31,
+      "hour": 23,
+      "minute": 59
+    }
+  },
+  "data_configs": {
+    "BBPM-1#": {
+      "ts": {
+        "is_float": false
+      },
+      "batch_id": {
+        "is_float": false
+      },
+      "mbxh": {
+        "is_float": false
+      },
+      "silo": {
+        "is_float": false
+      },
+      "pj": {
+        "is_float": false
+      },
+      "lot": {
+        "is_float": false
+      },
+      "bzb_cn": {
+        "is_float": false
+      },
+      "bzzl_cn": {
+        "is_float": true,
+        "decimals": 2
+      },
+      "fcz": {
+        "is_float": false
+      },
+      "lzs_cn": {
+        "is_float": false
+      },
+      "bzzl_cumulative": {
+        "is_float": false
+      },
+      "tkbgys_cn": {
+        "is_float": false
+      },
+      "tkbgg_cn": {
+        "is_float": false
+      },
+      "bclyl": {
+        "is_float": false
+      },
+      "zbyl": {
+        "is_float": false
+      },
+      "bsws_cn": {
+        "is_float": false
+      },
+      "bznrsm_cn": {
+        "is_float": false
+      },
+      "tdg_cn": {
+        "is_float": false
+      },
+      "zkg_cn": {
+        "is_float": false
+      },
+      "xcg_cn": {
+        "is_float": false
+      },
+      "jdr_cn": {
+        "is_float": false
+      },
+      "zbzg_cn": {
+        "is_float": false
+      },
+      "backup0": {
+        "is_float": false
+      },
+      "backup1": {
+        "is_float": false
+      },
+      "bzb_raw": {
+        "is_float": false
+      },
+      "bzzl_raw": {
+        "is_float": false
+      },
+      "cal_zl": {
+        "is_float": false
+      },
+      "lzs_raw": {
+        "is_float": false
+      },
+      "lot_raw": {
+        "is_float": false
+      },
+      "silo_raw": {
+        "is_float": false
+      },
+      "pj_raw": {
+        "is_float": false
+      },
+      "bsws_raw": {
+        "is_float": false
+      },
+      "bznrsm_raw": {
+        "is_float": false
+      },
+      "tkbgys_raw": {
+        "is_float": false
+      },
+      "tdg_raw": {
+        "is_float": false
+      },
+      "zkg_raw": {
+        "is_float": false
+      },
+      "xcg_raw": {
+        "is_float": false
+      },
+      "jdr_raw": {
+        "is_float": false
+      },
+      "zbzg_raw": {
+        "is_float": false
+      },
+      "ycwyc_cn": {
+        "is_float": false
+      },
+      "ycwyc_raw": {
+        "is_float": false
+      },
+      "backup3_cn": {
+        "is_float": false
+      },
+      "backup3_raw": {
+        "is_float": false
+      },
+      "tkbgg_raw": {
+        "is_float": false
+      },
+      "backup4": {
+        "is_float": false
+      },
+      "lzscf": {
+        "is_float": false
+      },
+      "backup5": {
+        "is_float": false
+      },
+      "backup6": {
+        "is_float": false
+      },
+      "backup7": {
+        "is_float": false
+      },
+      "backup8": {
+        "is_float": false
+      },
+      "backup9": {
+        "is_float": false
+      },
+      "hj": {
+        "is_float": false
+      },
+      "backup11": {
+        "is_float": false
+      },
+      "backup12": {
+        "is_float": false
+      },
+      "backup13": {
+        "is_float": false
+      },
+      "backup14": {
+        "is_float": false
+      },
+      "backup15_cn": {
+        "is_float": false
+      },
+      "backup15_raw": {
+        "is_float": false
+      },
+      "backup16_cn": {
+        "is_float": false
+      },
+      "backup16_raw": {
+        "is_float": false
+      },
+      "backup17_cn": {
+        "is_float": false
+      },
+      "backup17_raw": {
+        "is_float": false
+      },
+      "backup18_cn": {
+        "is_float": false
+      },
+      "backup18_raw": {
+        "is_float": false
+      },
+      "backup19_cn": {
+        "is_float": false
+      },
+      "backup19_raw": {
+        "is_float": false
+      },
+      "device_id": {
+        "is_float": false
+      },
+      "ip_addr": {
+        "is_float": false
+      },
+      "port_num": {
+        "is_float": false
+      },
+      "device_name": {
+        "is_float": false
+      },
+      "device_type": {
+        "is_float": false
+      },
+      "location": {
+        "is_float": false
+      },
+      "description": {
+        "is_float": false
+      },
+      "manufacturer": {
+        "is_float": false
+      },
+      "model": {
+        "is_float": false
+      },
+      "protocol": {
+        "is_float": false
+      },
+      "group_name": {
+        "is_float": false
+      }
+    }
+  }
+}

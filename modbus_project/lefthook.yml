@@ -1,0 +1,4 @@
+pre-commit:
+  jobs:
+    - name: modbus-doc-sync
+      run: uv run python ModbusToDB/tools/check_docs_sync.py --staged

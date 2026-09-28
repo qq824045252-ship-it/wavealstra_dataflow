@@ -1,0 +1,43 @@
+**关键词**: `uv` `PyInstaller` `FastAPIGUI.spec` `ModbusTool.spec` `ModbusSimulator.spec` `VirtualPet.spec`
+
+**执行位置**: 项目根目录 `c:\Users/user\Documents\user\modbus_project`
+
+> ⚠️ 注意：必须用 `uv run python -m PyInstaller`（模块方式）。
+> 不要用 `uv run pyinstaller`（脚本入口），会报
+> `uv trampoline failed to canonicalize script path`。
+
+**FastAPIGUI 打包命令**:
+```batch
+uv run python -m PyInstaller FastAPIGUI.spec --clean --noconfirm
+```
+
+**输出**: `dist\FastAPIGUI\FastAPIGUI.exe`
+
+**ModbusTool 打包命令**:
+```batch
+uv run python -m PyInstaller ModbusTool.spec --clean --noconfirm
+```
+
+**输出**: `dist\ModbusTool\ModbusTool.exe`
+
+**ModbusSimulator 打包命令**:
+```batch
+uv run python -m PyInstaller ModbusSimulator.spec --clean --noconfirm
+```
+
+**输出**: `dist\ModbusSimulator\ModbusSimulator.exe`
+
+**VirtualPet（运维宠物）打包命令**:
+```batch
+uv run python -m PyInstaller VirtualPet.spec --clean --noconfirm
+```
+
+**输出**: `dist\VirtualPet\VirtualPet.exe`
+
+**连续打包多个程序**（或用根目录 `一键打包.bat` 菜单 1-5）:
+```batch
+uv run python -m PyInstaller FastAPIGUI.spec --clean --noconfirm
+uv run python -m PyInstaller ModbusTool.spec --clean --noconfirm
+uv run python -m PyInstaller ModbusSimulator.spec --clean --noconfirm
+uv run python -m PyInstaller VirtualPet.spec --clean --noconfirm
+```

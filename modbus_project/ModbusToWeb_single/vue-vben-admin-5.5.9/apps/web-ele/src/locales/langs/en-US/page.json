@@ -1,0 +1,39 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "codeLogin": "Code Login",
+    "qrcodeLogin": "Qr Code Login",
+    "forgetPassword": "Forget Password"
+  },
+  "dashboard": {
+    "title": "Overview",
+    "analytics": "Analytics",
+    "workspace": "Workspace",
+    "overview": "System Overview",
+    "systemHealth": "System Health",
+    "performanceAnalysis": "Performance Analysis",
+    "alertCenter": "Alert Center"
+  },
+  "production": {
+    "title": "Production Lines",
+    "spacePouch": "Bulk Bag Machine",
+    "bbpm_1": "BBPM-1#",
+    "cp5_1": "CP5-1#",
+    "cp5_2": "CP5-2#",
+    "cp5_3": "CP5-3#",
+    "cp3": "CP3#",
+    "ssp1": "SSP1#",
+    "ssp2": "SSP2#",
+    "paperBag": "Paper Bag",
+    "pbp": "PBP",
+    "filling": "Filling",
+    "thf": "THF"
+  },
+  "analytics": {
+    "title": "Data Analysis",
+    "intelligentAnalysis": "Intelligent Analysis",
+    "statisticsExport": "Report Export",
+    "dataStatistics": "Data Statistics"
+  }
+}

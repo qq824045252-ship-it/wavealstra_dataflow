@@ -1,0 +1,108 @@
+{
+  "poll_interval_sec": 15,
+  "fail_threshold": 2,
+  "recover_threshold": 1,
+  "always_on_top": true,
+  "sound": true,
+  "show_on_start": true,
+  "window_title": "运维宠物",
+  "stats": {
+    "enabled": true,
+    "db_path": "logs/stats.db",
+    "ingest_interval_sec": 30,
+    "timezone": "Asia/Shanghai",
+    "retain_event_days": 365,
+    "retain_daily_days": 365,
+    "default_history_days": 30
+  },
+  "targets": [
+    {
+      "id": "modbus_tool",
+      "name": "ModbusTool 采集",
+      "enabled": true,
+      "critical": true,
+      "process": {
+        "names": ["ModbusTool.exe", "python.exe", "pythonw.exe"],
+        "path_contains": ["ModbusTool", "Modbus_Tool", "ModbusToDB", "run_collector"]
+      },
+      "http": {
+        "urls": ["http://127.0.0.1:9100/metrics"],
+        "timeout_sec": 3.0
+      },
+      "log": {
+        "paths": [
+          "ModbusToDB/logs/modbus_tool.log",
+          "logs/modbus_tool.log",
+          "../ModbusToDB/logs/modbus_tool.log"
+        ],
+        "mode": "activity",
+        "max_age_sec": 600,
+        "read_bytes": 131072,
+        "heartbeat_regex": "\\[心跳\\]",
+        "heartbeat_interval_sec": 60,
+        "alive_regex": [
+          "\\[心跳\\]",
+          "数据采集已启动",
+          "采集线程",
+          "\\[ModbusTool",
+          "写入",
+          "采样"
+        ],
+        "dead_regex": [
+          "数据采集已停止",
+          "数据采集任务已取消",
+          "应用程序退出"
+        ]
+      }
+    },
+    {
+      "id": "fastapi_service",
+      "name": "FastAPI 服务",
+      "enabled": true,
+      "critical": true,
+      "http": {
+        "urls": ["http://127.0.0.1:8000/health"],
+        "timeout_sec": 3.0
+      }
+    },
+    {
+      "id": "fastapi_gui",
+      "name": "FastAPI GUI",
+      "enabled": true,
+      "critical": true,
+      "process": {
+        "names": ["FastAPIGUI.exe", "python.exe", "pythonw.exe"],
+        "path_contains": ["FastAPIGUI", "fastapi_gui", "Fastapi"]
+      },
+      "log": {
+        "paths": [
+          "Fastapi/logs/fastapi_gui.log",
+          "logs/fastapi_gui.log",
+          "../Fastapi/logs/fastapi_gui.log"
+        ],
+        "mode": "pattern",
+        "max_age_sec": 180,
+        "read_bytes": 262144,
+        "heartbeat_regex": "\\[心跳\\]",
+        "heartbeat_interval_sec": 60,
+        "alive_regex": [
+          "\\[心跳\\].*程序运行正常"
+        ],
+        "dead_regex": [
+          "用户主动退出应用程序",
+          "应用程序退出，退出码"
+        ]
+      }
+    },
+    {
+      "id": "simulator",
+      "name": "模拟器",
+      "enabled": false,
+      "critical": false,
+      "process": {
+        "names": ["ModbusSimulator.exe", "python.exe", "pythonw.exe"],
+        "path_contains": ["ModbusSimulator", "Modbus_Simulator", "analog_data"]
+      }
+    }
+  ]
+}

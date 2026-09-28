@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "mode": "interval",
+  "interval_days": 1,
+  "interval_hours": 0,
+  "interval_minutes": 0,
+  "interval_start_time": "00:00",
+  "daily_time": "03:00",
+  "max_backups": 2
+}

@@ -1,0 +1,185 @@
+{
+  "device_states": {
+    "127.0.0.1:5020": {
+      "current_batch_number": "20260814_00555",
+      "batch_start_time": 1786664855192,
+      "batch_trigger_value": 8,
+      "sequence_number": 555,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "127.0.0.1:5021": {
+      "current_batch_number": "20260814_00555",
+      "batch_start_time": 1786664855194,
+      "batch_trigger_value": 8,
+      "sequence_number": 555,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "127.0.0.1:5022": {
+      "current_batch_number": "20260814_00554",
+      "batch_start_time": 1786664855195,
+      "batch_trigger_value": 8,
+      "sequence_number": 554,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "127.0.0.1:5023": {
+      "current_batch_number": "20260814_00554",
+      "batch_start_time": 1786664855196,
+      "batch_trigger_value": 8,
+      "sequence_number": 554,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "127.0.0.1:5024": {
+      "current_batch_number": "20260814_00554",
+      "batch_start_time": 1786664855199,
+      "batch_trigger_value": 8,
+      "sequence_number": 554,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "127.0.0.1:5025": {
+      "current_batch_number": "20260814_00555",
+      "batch_start_time": 1786664855200,
+      "batch_trigger_value": 8,
+      "sequence_number": 555,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "127.0.0.1:5026": {
+      "current_batch_number": "20260814_00555",
+      "batch_start_time": 1786664855201,
+      "batch_trigger_value": 8,
+      "sequence_number": 555,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "127.0.0.1:5027": {
+      "current_batch_number": "20260814_00555",
+      "batch_start_time": 1786664873849,
+      "batch_trigger_value": "TEGEb2",
+      "sequence_number": 555,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260814",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "192.0.2.100:502": {
+      "current_batch_number": "20260803_00088",
+      "batch_start_time": null,
+      "batch_trigger_value": 10,
+      "sequence_number": 88,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "192.0.2.101:502": {
+      "current_batch_number": "20260803_00089",
+      "batch_start_time": null,
+      "batch_trigger_value": 10,
+      "sequence_number": 89,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "192.0.2.102:502": {
+      "current_batch_number": "20260803_00089",
+      "batch_start_time": null,
+      "batch_trigger_value": null,
+      "sequence_number": 89,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": true,
+      "is_restored": true
+    },
+    "192.0.2.103:502": {
+      "current_batch_number": "20260803_00089",
+      "batch_start_time": null,
+      "batch_trigger_value": 10,
+      "sequence_number": 89,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "192.0.2.104:502": {
+      "current_batch_number": "20260803_00089",
+      "batch_start_time": null,
+      "batch_trigger_value": 10,
+      "sequence_number": 89,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "192.0.2.105:502": {
+      "current_batch_number": "20260803_00089",
+      "batch_start_time": null,
+      "batch_trigger_value": 10,
+      "sequence_number": 89,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": false,
+      "is_restored": true
+    },
+    "192.0.2.107:502": {
+      "current_batch_number": "20260803_00089",
+      "batch_start_time": null,
+      "batch_trigger_value": null,
+      "sequence_number": 89,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": true,
+      "is_restored": true
+    },
+    "192.0.2.211:502": {
+      "current_batch_number": "20260803_00089",
+      "batch_start_time": null,
+      "batch_trigger_value": null,
+      "sequence_number": 89,
+      "was_reset": false,
+      "custom_prefix": "BATCH",
+      "last_batch_date": "20260803",
+      "restored_without_trigger_baseline": true,
+      "is_restored": true
+    }
+  },
+  "metrics": {
+    "total_batches": 11024,
+    "current_batch_count": 0
+  },
+  "last_saved": "2026-08-14T07:48:14.219913"
+}

@@ -1,0 +1,633 @@
+{
+  "version": "2.0",
+  "database": {
+    "ip": "192.0.2.121",
+    "port": 6030,
+    "database": "modbusdb",
+    "default_store_raw": true
+  },
+  "devices": [
+    {
+      "ip": "192.0.2.100",
+      "port": 502,
+      "protocol": "ModbusTCP",
+      "sample_interval": 0.1,
+      "registers": [
+        {
+          "address": 43001,
+          "name": "mbxh",
+          "type": "INT16",
+          "description": "每包序号",
+          "note": "配置运算"
+        },
+        {
+          "address": 43002,
+          "name": "backup0",
+          "type": "INT16",
+          "description": "备用0",
+          "note": "配置运算"
+        },
+        {
+          "address": 43003,
+          "name": "backup1",
+          "type": "INT16",
+          "description": "备用1",
+          "note": "配置运算"
+        },
+        {
+          "address": 43004,
+          "name": "bzb",
+          "type": "INT16",
+          "description": "包装别",
+          "note": "配置运算",
+          "conversion": {
+            "scaling": {
+              "multiplier": 0.1,
+              "offset": 0.0
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "bzb_raw",
+              "value_column": "bzb_cn"
+            }
+          }
+        },
+        {
+          "address": 43005,
+          "name": "fcz",
+          "type": "INT16",
+          "description": "复称值",
+          "note": "配置运算"
+        },
+        {
+          "address": 43006,
+          "name": "bzzl",
+          "type": "INT16",
+          "description": "包装重量",
+          "note": "已配置",
+          "conversion": {
+            "scaling": {
+              "multiplier": 0.1,
+              "offset": 0.0
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "bzzl_raw",
+              "value_column": "bzzl_cn"
+            }
+          },
+          "accumulation": {
+            "enabled": true,
+            "source_type": "register",
+            "column_name": "bzzl_cumulative",
+            "mode": "continuous",
+            "initial_value": 0,
+            "factor": 0.1,
+            "source_address": 43006,
+            "reset": {
+              "enabled": true,
+              "type": "internal_batch_field"
+            }
+          },
+          "calculation": {
+            "operations": [
+              {
+                "operator": "-",
+                "operand_type": "寄存器",
+                "operand": "fcz"
+              }
+            ],
+            "result_field": "cal_zl",
+            "decimals": 2,
+            "store_intermediate": false
+          }
+        },
+        {
+          "address": 43007,
+          "name": "lzs",
+          "type": "INT16",
+          "description": "零装数",
+          "note": "配置运算",
+          "conversion": {
+            "scaling": {
+              "multiplier": 0.1,
+              "offset": 0.0
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "lzs_raw",
+              "value_column": "lzs_cn"
+            }
+          }
+        },
+        {
+          "address": 43008,
+          "name": "zbyl",
+          "type": "INT16",
+          "description": "栈板用量",
+          "note": "配置运算"
+        },
+        {
+          "address": 43009,
+          "name": "bclyl",
+          "type": "INT16",
+          "description": "包材零用量",
+          "note": "配置运算"
+        },
+        {
+          "address": 43010,
+          "name": "lot",
+          "type": "STRING",
+          "description": "LOT",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {},
+            "storage": {
+              "store_raw": true,
+              "raw_column": "lot_raw",
+              "value_column": "lot_cn"
+            }
+          }
+        },
+        {
+          "address": 43020,
+          "name": "silo",
+          "type": "STRING",
+          "description": "SILO",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {},
+            "storage": {
+              "store_raw": true,
+              "raw_column": "silo_raw",
+              "value_column": "silo_cn"
+            }
+          }
+        },
+        {
+          "address": 43030,
+          "name": "pj",
+          "type": "STRING",
+          "description": "品级",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {},
+            "storage": {
+              "store_raw": true,
+              "raw_column": "pj_raw",
+              "value_column": "pj_cn"
+            }
+          }
+        },
+        {
+          "address": 43040,
+          "name": "bsws",
+          "type": "STRING",
+          "description": "保税/完税",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "ws": "完税",
+              "bs": "保税"
+            },
+            "advanced": {
+              "trim_spaces": true,
+              "remove_null_chars": true,
+              "fix_encoding": true,
+              "max_length": 255,
+              "truncate": true
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "bsws_raw",
+              "value_column": "bsws_cn"
+            }
+          }
+        },
+        {
+          "address": 43050,
+          "name": "bznrsm",
+          "type": "STRING",
+          "description": "包装内容说明",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "encoding_conversion": {
+              "to": "utf-8"
+            },
+            "value_mapping": {
+              "A1": "吨袋机",
+              "A2": "吨袋机2"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "bznrsm_raw",
+              "value_column": "bznrsm_cn"
+            }
+          }
+        },
+        {
+          "address": 43060,
+          "name": "tkbgys",
+          "type": "STRING",
+          "description": "太空包供应商",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "A2": "吨袋机供应商",
+              "A1": "吨袋机供应商2"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "tkbgys_raw",
+              "value_column": "tkbgys_cn"
+            }
+          }
+        },
+        {
+          "address": 43070,
+          "name": "tdg",
+          "type": "STRING",
+          "description": "套袋工",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "A1": "工人09",
+              "A2": "工人10",
+              "A3": "工人11",
+              "A4": "工人12"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "tdg_raw",
+              "value_column": "tdg_cn"
+            }
+          }
+        },
+        {
+          "address": 43080,
+          "name": "zkg",
+          "type": "STRING",
+          "description": "扎口工",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "B1": "工人01",
+              "B2": "工人02",
+              "B3": "工人03",
+              "B4": "工人04"
+            },
+            "advanced": {
+              "trim_spaces": true,
+              "remove_null_chars": true,
+              "fix_encoding": true,
+              "max_length": 255,
+              "truncate": true
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "zkg_raw",
+              "value_column": "zkg_cn"
+            }
+          }
+        },
+        {
+          "address": 43090,
+          "name": "xcg",
+          "type": "STRING",
+          "description": "叉车工",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "D1": "工人05",
+              "D2": "工人06",
+              "D3": "工人07",
+              "D4": "工人08"
+            },
+            "advanced": {
+              "trim_spaces": true,
+              "remove_null_chars": true,
+              "fix_encoding": true,
+              "max_length": 255,
+              "truncate": true
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "xcg_raw",
+              "value_column": "xcg_cn"
+            }
+          }
+        },
+        {
+          "address": 43100,
+          "name": "jdr",
+          "type": "STRING",
+          "description": "监督人",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "A1": "好"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "jdr_raw",
+              "value_column": "jdr_cn"
+            }
+          }
+        },
+        {
+          "address": 43110,
+          "name": "zbzg",
+          "type": "STRING",
+          "description": "值班主管",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "A1": "好"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "zbzg_raw",
+              "value_column": "zbzg_cn"
+            }
+          }
+        },
+        {
+          "address": 43120,
+          "name": "ycwyc",
+          "type": "STRING",
+          "description": "异常/无异常",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "Y": "异常",
+              "N": "无异常"
+            },
+            "advanced": {
+              "trim_spaces": true,
+              "remove_null_chars": true,
+              "fix_encoding": true,
+              "max_length": 255,
+              "truncate": true
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "ycwyc_raw",
+              "value_column": "ycwyc_cn"
+            }
+          }
+        },
+        {
+          "address": 43130,
+          "name": "backup3",
+          "type": "STRING",
+          "description": "备注3",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "bk1": "备注1"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "backup3_raw",
+              "value_column": "backup3_cn"
+            }
+          }
+        },
+        {
+          "address": 43140,
+          "name": "tkbgg",
+          "type": "STRING",
+          "description": "太空包规格",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "A1": "好"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "tkbgg_raw",
+              "value_column": "tkbgg_cn"
+            }
+          }
+        },
+        {
+          "address": 43150,
+          "name": "backup4",
+          "type": "FLOAT32",
+          "description": "备用4",
+          "note": "配置运算"
+        },
+        {
+          "address": 43160,
+          "name": "lzscf",
+          "type": "BOOL",
+          "description": "零装数触发",
+          "note": "配置运算"
+        },
+        {
+          "address": 43171,
+          "name": "backup5",
+          "type": "INT16",
+          "note": "配置运算"
+        },
+        {
+          "address": 43172,
+          "name": "backup6",
+          "type": "INT16",
+          "note": "配置运算"
+        },
+        {
+          "address": 43173,
+          "name": "backup7",
+          "type": "INT16",
+          "note": "配置运算"
+        },
+        {
+          "address": 43174,
+          "name": "backup8",
+          "type": "INT16",
+          "note": "配置运算"
+        },
+        {
+          "address": 43175,
+          "name": "backup9",
+          "type": "INT16",
+          "note": "配置运算"
+        },
+        {
+          "address": 43176,
+          "name": "hj",
+          "type": "FLOAT32",
+          "description": "合计",
+          "note": "配置运算"
+        },
+        {
+          "address": 43178,
+          "name": "backup11",
+          "type": "FLOAT32",
+          "note": "配置运算"
+        },
+        {
+          "address": 43180,
+          "name": "backup12",
+          "type": "FLOAT32",
+          "note": "配置运算"
+        },
+        {
+          "address": 43182,
+          "name": "backup13",
+          "type": "FLOAT32",
+          "note": "配置运算"
+        },
+        {
+          "address": 43184,
+          "name": "backup14",
+          "type": "FLOAT32",
+          "note": "配置运算"
+        },
+        {
+          "address": 43186,
+          "name": "backup15",
+          "type": "STRING",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "bk1": "备注1"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "backup15_raw",
+              "value_column": "backup15_cn"
+            }
+          }
+        },
+        {
+          "address": 43196,
+          "name": "backup16",
+          "type": "STRING",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "bk1": "备注1"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "backup16_raw",
+              "value_column": "backup16_cn"
+            }
+          }
+        },
+        {
+          "address": 43206,
+          "name": "backup17",
+          "type": "STRING",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "bk1": "备注1"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "backup17_raw",
+              "value_column": "backup17_cn"
+            }
+          }
+        },
+        {
+          "address": 43216,
+          "name": "backup18",
+          "type": "STRING",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "bk1": "备注1"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "backup18_raw",
+              "value_column": "backup18_cn"
+            }
+          }
+        },
+        {
+          "address": 43226,
+          "name": "backup19",
+          "type": "STRING",
+          "note": "配置运算",
+          "length": 10,
+          "conversion": {
+            "value_mapping": {
+              "bk1": "备注1"
+            },
+            "storage": {
+              "store_raw": true,
+              "raw_column": "backup19_raw",
+              "value_column": "backup19_cn"
+            }
+          }
+        }
+      ],
+      "device_name": "BBPM_1#",
+      "device_type": "PLC",
+      "location": "BBPM_1#",
+      "description": "",
+      "manufacturer": "",
+      "model": "",
+      "group_name": "吨袋机",
+      "global_deduplication": {
+        "enabled": true,
+        "conditions": [
+          {
+            "register": 43001,
+            "type": "change"
+          }
+        ],
+        "logic": "or",
+        "storage": {
+          "store_first": true,
+          "max_interval": 0,
+          "store_on_error": true
+        }
+      },
+      "batch_number_generator": {
+        "enabled": true,
+        "batch_field_name": "batch_id",
+        "format": "日期+序号（20250606_001）",
+        "prefix": "BATCH_",
+        "trigger_register": 43001,
+        "start_value": 1,
+        "growth_direction": "单调递增（0/1 → n）",
+        "reset_condition": "值回到起始值（自动重置）",
+        "storage": {
+          "store_trigger_value": true,
+          "trigger_value_field_name": "batch_trigger_value",
+          "store_start_time": true
+        }
+      }
+    }
+  ],
+  "table_merger": {
+    "enabled": false,
+    "merge_interval_seconds": 1,
+    "time_window_ms": 100,
+    "merges": []
+  }
+}

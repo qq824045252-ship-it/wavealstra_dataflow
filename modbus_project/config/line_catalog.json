@@ -1,0 +1,3104 @@
+{
+  "version": 1,
+  "schema": "line_catalog/v1",
+  "description": "产线/点位元数据目录（P5）。可作为可选单一源：export 从现网配置生成；validate 校验；sync 默认 dry-run，显式 --apply 才写回 mapping/阈值桩/fallback JSON 等。",
+  "generated_at": "2026-08-03T08:55:21",
+  "source": {
+    "modbus": "ModbusToDB/modbus_config.json",
+    "fastapi": "Fastapi/db_query_config.json",
+    "frontend_fallback": "vue-vben-admin-5.5.9/apps/web-ele/src/config/production-lines.ts"
+  },
+  "lines": [
+    {
+      "line_id": "cp5_1",
+      "sub_table": "cp5_1",
+      "line_name": "CP5-1#",
+      "display_name": "CP5-1",
+      "group": "space-pouch",
+      "group_label": "太空包",
+      "order": 1,
+      "enabled": true,
+      "threshold_key": "cp5_1",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "cp5-1"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5020",
+        "devicePort": "5020"
+      },
+      "device": {
+        "device_name": "CP5_1#",
+        "ip": "192.0.2.100",
+        "port": 502,
+        "derived_sub_table": "cp5_1",
+        "group_name": "太空包"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "mbxh",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "silo",
+          "custom_name": "SILO",
+          "visible": true,
+          "role": "silo"
+        },
+        {
+          "name": "pj",
+          "custom_name": "品级",
+          "visible": true
+        },
+        {
+          "name": "lot",
+          "custom_name": "LOT NO.",
+          "visible": true,
+          "role": "lot"
+        },
+        {
+          "name": "bzb_cn",
+          "custom_name": "包装别(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cn",
+          "custom_name": "包装重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "fcz",
+          "custom_name": "复称值(kg)",
+          "visible": true
+        },
+        {
+          "name": "lzs_cn",
+          "custom_name": "零装数(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cumulative",
+          "custom_name": "合计重量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "tkbgys_cn",
+          "custom_name": "太空包供应商",
+          "visible": true
+        },
+        {
+          "name": "tkbgg_cn",
+          "custom_name": "太空包规格",
+          "visible": true
+        },
+        {
+          "name": "bclyl",
+          "custom_name": "包材领用量",
+          "visible": true
+        },
+        {
+          "name": "zbyl",
+          "custom_name": "栈板用量",
+          "visible": true
+        },
+        {
+          "name": "bsws_cn",
+          "custom_name": "保税/完税",
+          "visible": true
+        },
+        {
+          "name": "bznrsm_cn",
+          "custom_name": "包装内容说明",
+          "visible": true
+        },
+        {
+          "name": "tdg_cn",
+          "custom_name": "套袋工",
+          "visible": true
+        },
+        {
+          "name": "zkg_cn",
+          "custom_name": "扎口工",
+          "visible": true
+        },
+        {
+          "name": "xcg_cn",
+          "custom_name": "叉车工",
+          "visible": true
+        },
+        {
+          "name": "jdr_cn",
+          "custom_name": "监督人",
+          "visible": true
+        },
+        {
+          "name": "zbzg_cn",
+          "custom_name": "值班主管",
+          "visible": true
+        },
+        {
+          "name": "backup0",
+          "custom_name": "backup0",
+          "visible": false
+        },
+        {
+          "name": "backup1",
+          "custom_name": "backup1",
+          "visible": false
+        },
+        {
+          "name": "bzb_raw",
+          "custom_name": "bzb_raw",
+          "visible": false
+        },
+        {
+          "name": "bzzl_raw",
+          "custom_name": "bzzl_raw",
+          "visible": false
+        },
+        {
+          "name": "cal_zl",
+          "custom_name": "cal_zl",
+          "visible": false
+        },
+        {
+          "name": "lzs_raw",
+          "custom_name": "lzs_raw",
+          "visible": false
+        },
+        {
+          "name": "lot_raw",
+          "custom_name": "lot_raw",
+          "visible": false
+        },
+        {
+          "name": "silo_raw",
+          "custom_name": "silo_raw",
+          "visible": false
+        },
+        {
+          "name": "pj_raw",
+          "custom_name": "pj_raw",
+          "visible": false
+        },
+        {
+          "name": "bsws_raw",
+          "custom_name": "bsws_raw",
+          "visible": false
+        },
+        {
+          "name": "bznrsm_raw",
+          "custom_name": "bznrsm_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgys_raw",
+          "custom_name": "tkbgys_raw",
+          "visible": false
+        },
+        {
+          "name": "tdg_raw",
+          "custom_name": "tdg_raw",
+          "visible": false
+        },
+        {
+          "name": "zkg_raw",
+          "custom_name": "zkg_raw",
+          "visible": false
+        },
+        {
+          "name": "xcg_raw",
+          "custom_name": "xcg_raw",
+          "visible": false
+        },
+        {
+          "name": "jdr_raw",
+          "custom_name": "jdr_raw",
+          "visible": false
+        },
+        {
+          "name": "zbzg_raw",
+          "custom_name": "zbzg_raw",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_cn",
+          "custom_name": "ycwyc_cn",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_raw",
+          "custom_name": "ycwyc_raw",
+          "visible": false
+        },
+        {
+          "name": "backup3_cn",
+          "custom_name": "backup3_cn",
+          "visible": false
+        },
+        {
+          "name": "backup3_raw",
+          "custom_name": "backup3_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgg_raw",
+          "custom_name": "tkbgg_raw",
+          "visible": false
+        },
+        {
+          "name": "backup4",
+          "custom_name": "backup4",
+          "visible": false
+        },
+        {
+          "name": "lzscf",
+          "custom_name": "零装数触发",
+          "visible": false
+        },
+        {
+          "name": "backup5",
+          "custom_name": "backup5",
+          "visible": false
+        },
+        {
+          "name": "backup6",
+          "custom_name": "backup6",
+          "visible": false
+        },
+        {
+          "name": "backup7",
+          "custom_name": "backup7",
+          "visible": false
+        },
+        {
+          "name": "backup8",
+          "custom_name": "backup8",
+          "visible": false
+        },
+        {
+          "name": "backup9",
+          "custom_name": "backup9",
+          "visible": false
+        },
+        {
+          "name": "hj",
+          "custom_name": "hj",
+          "visible": false
+        },
+        {
+          "name": "backup11",
+          "custom_name": "backup11",
+          "visible": false
+        },
+        {
+          "name": "backup12",
+          "custom_name": "backup12",
+          "visible": false
+        },
+        {
+          "name": "backup13",
+          "custom_name": "backup13",
+          "visible": false
+        },
+        {
+          "name": "backup14",
+          "custom_name": "backup14",
+          "visible": false
+        },
+        {
+          "name": "backup15_cn",
+          "custom_name": "backup15_cn",
+          "visible": false
+        },
+        {
+          "name": "backup15_raw",
+          "custom_name": "backup15_raw",
+          "visible": false
+        },
+        {
+          "name": "backup16_cn",
+          "custom_name": "backup16_cn",
+          "visible": false
+        },
+        {
+          "name": "backup16_raw",
+          "custom_name": "backup16_raw",
+          "visible": false
+        },
+        {
+          "name": "backup17_cn",
+          "custom_name": "backup17_cn",
+          "visible": false
+        },
+        {
+          "name": "backup17_raw",
+          "custom_name": "backup17_raw",
+          "visible": false
+        },
+        {
+          "name": "backup18_cn",
+          "custom_name": "backup18_cn",
+          "visible": false
+        },
+        {
+          "name": "backup18_raw",
+          "custom_name": "backup18_raw",
+          "visible": false
+        },
+        {
+          "name": "backup19_cn",
+          "custom_name": "backup19_cn",
+          "visible": false
+        },
+        {
+          "name": "backup19_raw",
+          "custom_name": "backup19_raw",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "line_id": "cp5_2",
+      "sub_table": "cp5_2",
+      "line_name": "CP5-2#",
+      "display_name": "CP5-2",
+      "group": "space-pouch",
+      "group_label": "太空包",
+      "order": 2,
+      "enabled": true,
+      "threshold_key": "cp5_2",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "cp5-2"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5021",
+        "devicePort": "5021"
+      },
+      "device": {
+        "device_name": "CP5_2#",
+        "ip": "192.0.2.101",
+        "port": 502,
+        "derived_sub_table": "cp5_2",
+        "group_name": "太空包"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "mbxh",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "silo",
+          "custom_name": "SILO",
+          "visible": true,
+          "role": "silo"
+        },
+        {
+          "name": "pj",
+          "custom_name": "品级",
+          "visible": true
+        },
+        {
+          "name": "lot",
+          "custom_name": "LOT NO.",
+          "visible": true,
+          "role": "lot"
+        },
+        {
+          "name": "bzb_cn",
+          "custom_name": "包装别(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cn",
+          "custom_name": "包装重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "fcz",
+          "custom_name": "复称值(kg)",
+          "visible": true
+        },
+        {
+          "name": "lzs_cn",
+          "custom_name": "零装数(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cumulative",
+          "custom_name": "合计重量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "tkbgys_cn",
+          "custom_name": "太空包供应商",
+          "visible": true
+        },
+        {
+          "name": "tkbgg_cn",
+          "custom_name": "太空包规格",
+          "visible": true
+        },
+        {
+          "name": "bclyl",
+          "custom_name": "包材领用量",
+          "visible": true
+        },
+        {
+          "name": "zbyl",
+          "custom_name": "栈板用量",
+          "visible": true
+        },
+        {
+          "name": "bsws_cn",
+          "custom_name": "保税/完税",
+          "visible": true
+        },
+        {
+          "name": "bznrsm_cn",
+          "custom_name": "包装内容说明",
+          "visible": true
+        },
+        {
+          "name": "tdg_cn",
+          "custom_name": "套袋工",
+          "visible": true
+        },
+        {
+          "name": "zkg_cn",
+          "custom_name": "扎口工",
+          "visible": true
+        },
+        {
+          "name": "xcg_cn",
+          "custom_name": "叉车工",
+          "visible": true
+        },
+        {
+          "name": "jdr_cn",
+          "custom_name": "监督人",
+          "visible": true
+        },
+        {
+          "name": "zbzg_cn",
+          "custom_name": "值班主管",
+          "visible": true
+        },
+        {
+          "name": "backup0",
+          "custom_name": "backup0",
+          "visible": false
+        },
+        {
+          "name": "backup1",
+          "custom_name": "backup1",
+          "visible": false
+        },
+        {
+          "name": "bzb_raw",
+          "custom_name": "bzb_raw",
+          "visible": false
+        },
+        {
+          "name": "bzzl_raw",
+          "custom_name": "bzzl_raw",
+          "visible": false
+        },
+        {
+          "name": "cal_zl",
+          "custom_name": "cal_zl",
+          "visible": false
+        },
+        {
+          "name": "lzs_raw",
+          "custom_name": "lzs_raw",
+          "visible": false
+        },
+        {
+          "name": "lot_raw",
+          "custom_name": "lot_raw",
+          "visible": false
+        },
+        {
+          "name": "silo_raw",
+          "custom_name": "silo_raw",
+          "visible": false
+        },
+        {
+          "name": "pj_raw",
+          "custom_name": "pj_raw",
+          "visible": false
+        },
+        {
+          "name": "bsws_raw",
+          "custom_name": "bsws_raw",
+          "visible": false
+        },
+        {
+          "name": "bznrsm_raw",
+          "custom_name": "bznrsm_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgys_raw",
+          "custom_name": "tkbgys_raw",
+          "visible": false
+        },
+        {
+          "name": "tdg_raw",
+          "custom_name": "tdg_raw",
+          "visible": false
+        },
+        {
+          "name": "zkg_raw",
+          "custom_name": "zkg_raw",
+          "visible": false
+        },
+        {
+          "name": "xcg_raw",
+          "custom_name": "xcg_raw",
+          "visible": false
+        },
+        {
+          "name": "jdr_raw",
+          "custom_name": "jdr_raw",
+          "visible": false
+        },
+        {
+          "name": "zbzg_raw",
+          "custom_name": "zbzg_raw",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_cn",
+          "custom_name": "ycwyc_cn",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_raw",
+          "custom_name": "ycwyc_raw",
+          "visible": false
+        },
+        {
+          "name": "backup3_cn",
+          "custom_name": "backup3_cn",
+          "visible": false
+        },
+        {
+          "name": "backup3_raw",
+          "custom_name": "backup3_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgg_raw",
+          "custom_name": "tkbgg_raw",
+          "visible": false
+        },
+        {
+          "name": "backup4",
+          "custom_name": "backup4",
+          "visible": false
+        },
+        {
+          "name": "lzscf",
+          "custom_name": "零装数触发",
+          "visible": false
+        },
+        {
+          "name": "backup5",
+          "custom_name": "backup5",
+          "visible": false
+        },
+        {
+          "name": "backup6",
+          "custom_name": "backup6",
+          "visible": false
+        },
+        {
+          "name": "backup7",
+          "custom_name": "backup7",
+          "visible": false
+        },
+        {
+          "name": "backup8",
+          "custom_name": "backup8",
+          "visible": false
+        },
+        {
+          "name": "backup9",
+          "custom_name": "backup9",
+          "visible": false
+        },
+        {
+          "name": "hj",
+          "custom_name": "hj",
+          "visible": false
+        },
+        {
+          "name": "backup11",
+          "custom_name": "backup11",
+          "visible": false
+        },
+        {
+          "name": "backup12",
+          "custom_name": "backup12",
+          "visible": false
+        },
+        {
+          "name": "backup13",
+          "custom_name": "backup13",
+          "visible": false
+        },
+        {
+          "name": "backup14",
+          "custom_name": "backup14",
+          "visible": false
+        },
+        {
+          "name": "backup15_cn",
+          "custom_name": "backup15_cn",
+          "visible": false
+        },
+        {
+          "name": "backup15_raw",
+          "custom_name": "backup15_raw",
+          "visible": false
+        },
+        {
+          "name": "backup16_cn",
+          "custom_name": "backup16_cn",
+          "visible": false
+        },
+        {
+          "name": "backup16_raw",
+          "custom_name": "backup16_raw",
+          "visible": false
+        },
+        {
+          "name": "backup17_cn",
+          "custom_name": "backup17_cn",
+          "visible": false
+        },
+        {
+          "name": "backup17_raw",
+          "custom_name": "backup17_raw",
+          "visible": false
+        },
+        {
+          "name": "backup18_cn",
+          "custom_name": "backup18_cn",
+          "visible": false
+        },
+        {
+          "name": "backup18_raw",
+          "custom_name": "backup18_raw",
+          "visible": false
+        },
+        {
+          "name": "backup19_cn",
+          "custom_name": "backup19_cn",
+          "visible": false
+        },
+        {
+          "name": "backup19_raw",
+          "custom_name": "backup19_raw",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "line_id": "cp5_3",
+      "sub_table": "cp5_3",
+      "line_name": "CP5-3#",
+      "display_name": "CP5-3",
+      "group": "space-pouch",
+      "group_label": "太空包",
+      "order": 3,
+      "enabled": true,
+      "threshold_key": "cp5_3",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "cp5-3"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5022",
+        "devicePort": "5022"
+      },
+      "device": {
+        "device_name": "CP5_3#",
+        "ip": "192.0.2.102",
+        "port": 502,
+        "derived_sub_table": "cp5_3",
+        "group_name": "太空包"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "mbxh",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "silo",
+          "custom_name": "SILO",
+          "visible": true,
+          "role": "silo"
+        },
+        {
+          "name": "pj",
+          "custom_name": "品级",
+          "visible": true
+        },
+        {
+          "name": "lot",
+          "custom_name": "LOT NO.",
+          "visible": true,
+          "role": "lot"
+        },
+        {
+          "name": "bzb_cn",
+          "custom_name": "包装别(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cn",
+          "custom_name": "包装重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "fcz",
+          "custom_name": "复称值(kg)",
+          "visible": true
+        },
+        {
+          "name": "lzs_cn",
+          "custom_name": "零装数(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cumulative",
+          "custom_name": "合计重量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "tkbgys_cn",
+          "custom_name": "太空包供应商",
+          "visible": true
+        },
+        {
+          "name": "tkbgg_cn",
+          "custom_name": "太空包规格",
+          "visible": true
+        },
+        {
+          "name": "bclyl",
+          "custom_name": "包材领用量",
+          "visible": true
+        },
+        {
+          "name": "zbyl",
+          "custom_name": "栈板用量",
+          "visible": true
+        },
+        {
+          "name": "bsws_cn",
+          "custom_name": "保税/完税",
+          "visible": true
+        },
+        {
+          "name": "bznrsm_cn",
+          "custom_name": "包装内容说明",
+          "visible": true
+        },
+        {
+          "name": "tdg_cn",
+          "custom_name": "套袋工",
+          "visible": true
+        },
+        {
+          "name": "zkg_cn",
+          "custom_name": "扎口工",
+          "visible": true
+        },
+        {
+          "name": "xcg_cn",
+          "custom_name": "叉车工",
+          "visible": true
+        },
+        {
+          "name": "jdr_cn",
+          "custom_name": "监督人",
+          "visible": true
+        },
+        {
+          "name": "zbzg_cn",
+          "custom_name": "值班主管",
+          "visible": true
+        },
+        {
+          "name": "backup0",
+          "custom_name": "backup0",
+          "visible": false
+        },
+        {
+          "name": "backup1",
+          "custom_name": "backup1",
+          "visible": false
+        },
+        {
+          "name": "bzb_raw",
+          "custom_name": "bzb_raw",
+          "visible": false
+        },
+        {
+          "name": "bzzl_raw",
+          "custom_name": "bzzl_raw",
+          "visible": false
+        },
+        {
+          "name": "cal_zl",
+          "custom_name": "cal_zl",
+          "visible": false
+        },
+        {
+          "name": "lzs_raw",
+          "custom_name": "lzs_raw",
+          "visible": false
+        },
+        {
+          "name": "lot_raw",
+          "custom_name": "lot_raw",
+          "visible": false
+        },
+        {
+          "name": "silo_raw",
+          "custom_name": "silo_raw",
+          "visible": false
+        },
+        {
+          "name": "pj_raw",
+          "custom_name": "pj_raw",
+          "visible": false
+        },
+        {
+          "name": "bsws_raw",
+          "custom_name": "bsws_raw",
+          "visible": false
+        },
+        {
+          "name": "bznrsm_raw",
+          "custom_name": "bznrsm_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgys_raw",
+          "custom_name": "tkbgys_raw",
+          "visible": false
+        },
+        {
+          "name": "tdg_raw",
+          "custom_name": "tdg_raw",
+          "visible": false
+        },
+        {
+          "name": "zkg_raw",
+          "custom_name": "zkg_raw",
+          "visible": false
+        },
+        {
+          "name": "xcg_raw",
+          "custom_name": "xcg_raw",
+          "visible": false
+        },
+        {
+          "name": "jdr_raw",
+          "custom_name": "jdr_raw",
+          "visible": false
+        },
+        {
+          "name": "zbzg_raw",
+          "custom_name": "zbzg_raw",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_cn",
+          "custom_name": "ycwyc_cn",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_raw",
+          "custom_name": "ycwyc_raw",
+          "visible": false
+        },
+        {
+          "name": "backup3_cn",
+          "custom_name": "backup3_cn",
+          "visible": false
+        },
+        {
+          "name": "backup3_raw",
+          "custom_name": "backup3_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgg_raw",
+          "custom_name": "tkbgg_raw",
+          "visible": false
+        },
+        {
+          "name": "backup4",
+          "custom_name": "backup4",
+          "visible": false
+        },
+        {
+          "name": "lzscf",
+          "custom_name": "零装数触发",
+          "visible": false
+        },
+        {
+          "name": "backup5",
+          "custom_name": "backup5",
+          "visible": false
+        },
+        {
+          "name": "backup6",
+          "custom_name": "backup6",
+          "visible": false
+        },
+        {
+          "name": "backup7",
+          "custom_name": "backup7",
+          "visible": false
+        },
+        {
+          "name": "backup8",
+          "custom_name": "backup8",
+          "visible": false
+        },
+        {
+          "name": "backup9",
+          "custom_name": "backup9",
+          "visible": false
+        },
+        {
+          "name": "hj",
+          "custom_name": "hj",
+          "visible": false
+        },
+        {
+          "name": "backup11",
+          "custom_name": "backup11",
+          "visible": false
+        },
+        {
+          "name": "backup12",
+          "custom_name": "backup12",
+          "visible": false
+        },
+        {
+          "name": "backup13",
+          "custom_name": "backup13",
+          "visible": false
+        },
+        {
+          "name": "backup14",
+          "custom_name": "backup14",
+          "visible": false
+        },
+        {
+          "name": "backup15_cn",
+          "custom_name": "backup15_cn",
+          "visible": false
+        },
+        {
+          "name": "backup15_raw",
+          "custom_name": "backup15_raw",
+          "visible": false
+        },
+        {
+          "name": "backup16_cn",
+          "custom_name": "backup16_cn",
+          "visible": false
+        },
+        {
+          "name": "backup16_raw",
+          "custom_name": "backup16_raw",
+          "visible": false
+        },
+        {
+          "name": "backup17_cn",
+          "custom_name": "backup17_cn",
+          "visible": false
+        },
+        {
+          "name": "backup17_raw",
+          "custom_name": "backup17_raw",
+          "visible": false
+        },
+        {
+          "name": "backup18_cn",
+          "custom_name": "backup18_cn",
+          "visible": false
+        },
+        {
+          "name": "backup18_raw",
+          "custom_name": "backup18_raw",
+          "visible": false
+        },
+        {
+          "name": "backup19_cn",
+          "custom_name": "backup19_cn",
+          "visible": false
+        },
+        {
+          "name": "backup19_raw",
+          "custom_name": "backup19_raw",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "line_id": "cp3",
+      "sub_table": "cp3",
+      "line_name": "CP3#",
+      "display_name": "CP3",
+      "group": "space-pouch",
+      "group_label": "太空包",
+      "order": 4,
+      "enabled": true,
+      "threshold_key": "cp3",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "cp3"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5023",
+        "devicePort": "5023"
+      },
+      "device": {
+        "device_name": "CP3",
+        "ip": "192.0.2.103",
+        "port": 502,
+        "derived_sub_table": "cp3",
+        "group_name": "太空包"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "mbxh",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "silo",
+          "custom_name": "SILO",
+          "visible": true,
+          "role": "silo"
+        },
+        {
+          "name": "pj",
+          "custom_name": "品级",
+          "visible": true
+        },
+        {
+          "name": "lot",
+          "custom_name": "LOT NO.",
+          "visible": true,
+          "role": "lot"
+        },
+        {
+          "name": "bzb_cn",
+          "custom_name": "包装别(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cn",
+          "custom_name": "包装重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "fcz",
+          "custom_name": "复称值(kg)",
+          "visible": true
+        },
+        {
+          "name": "lzs_cn",
+          "custom_name": "零装数(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cumulative",
+          "custom_name": "合计重量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "tkbgys_cn",
+          "custom_name": "太空包供应商",
+          "visible": true
+        },
+        {
+          "name": "tkbgg_cn",
+          "custom_name": "太空包规格",
+          "visible": true
+        },
+        {
+          "name": "bclyl",
+          "custom_name": "包材领用量",
+          "visible": true
+        },
+        {
+          "name": "zbyl",
+          "custom_name": "栈板用量",
+          "visible": true
+        },
+        {
+          "name": "bsws_cn",
+          "custom_name": "保税/完税",
+          "visible": true
+        },
+        {
+          "name": "bznrsm_cn",
+          "custom_name": "包装内容说明",
+          "visible": true
+        },
+        {
+          "name": "tdg_cn",
+          "custom_name": "套袋工",
+          "visible": true
+        },
+        {
+          "name": "zkg_cn",
+          "custom_name": "扎口工",
+          "visible": true
+        },
+        {
+          "name": "xcg_cn",
+          "custom_name": "叉车工",
+          "visible": true
+        },
+        {
+          "name": "jdr_cn",
+          "custom_name": "监督人",
+          "visible": true
+        },
+        {
+          "name": "zbzg_cn",
+          "custom_name": "值班主管",
+          "visible": true
+        },
+        {
+          "name": "backup0",
+          "custom_name": "backup0",
+          "visible": false
+        },
+        {
+          "name": "backup1",
+          "custom_name": "backup1",
+          "visible": false
+        },
+        {
+          "name": "bzb_raw",
+          "custom_name": "bzb_raw",
+          "visible": false
+        },
+        {
+          "name": "bzzl_raw",
+          "custom_name": "bzzl_raw",
+          "visible": false
+        },
+        {
+          "name": "cal_zl",
+          "custom_name": "cal_zl",
+          "visible": false
+        },
+        {
+          "name": "lzs_raw",
+          "custom_name": "lzs_raw",
+          "visible": false
+        },
+        {
+          "name": "lot_raw",
+          "custom_name": "lot_raw",
+          "visible": false
+        },
+        {
+          "name": "silo_raw",
+          "custom_name": "silo_raw",
+          "visible": false
+        },
+        {
+          "name": "pj_raw",
+          "custom_name": "pj_raw",
+          "visible": false
+        },
+        {
+          "name": "bsws_raw",
+          "custom_name": "bsws_raw",
+          "visible": false
+        },
+        {
+          "name": "bznrsm_raw",
+          "custom_name": "bznrsm_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgys_raw",
+          "custom_name": "tkbgys_raw",
+          "visible": false
+        },
+        {
+          "name": "tdg_raw",
+          "custom_name": "tdg_raw",
+          "visible": false
+        },
+        {
+          "name": "zkg_raw",
+          "custom_name": "zkg_raw",
+          "visible": false
+        },
+        {
+          "name": "xcg_raw",
+          "custom_name": "xcg_raw",
+          "visible": false
+        },
+        {
+          "name": "jdr_raw",
+          "custom_name": "jdr_raw",
+          "visible": false
+        },
+        {
+          "name": "zbzg_raw",
+          "custom_name": "zbzg_raw",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_cn",
+          "custom_name": "ycwyc_cn",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_raw",
+          "custom_name": "ycwyc_raw",
+          "visible": false
+        },
+        {
+          "name": "backup3_cn",
+          "custom_name": "backup3_cn",
+          "visible": false
+        },
+        {
+          "name": "backup3_raw",
+          "custom_name": "backup3_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgg_raw",
+          "custom_name": "tkbgg_raw",
+          "visible": false
+        },
+        {
+          "name": "backup4",
+          "custom_name": "backup4",
+          "visible": false
+        },
+        {
+          "name": "lzscf",
+          "custom_name": "零装数触发",
+          "visible": false
+        },
+        {
+          "name": "backup5",
+          "custom_name": "backup5",
+          "visible": false
+        },
+        {
+          "name": "backup6",
+          "custom_name": "backup6",
+          "visible": false
+        },
+        {
+          "name": "backup7",
+          "custom_name": "backup7",
+          "visible": false
+        },
+        {
+          "name": "backup8",
+          "custom_name": "backup8",
+          "visible": false
+        },
+        {
+          "name": "backup9",
+          "custom_name": "backup9",
+          "visible": false
+        },
+        {
+          "name": "hj",
+          "custom_name": "hj",
+          "visible": false
+        },
+        {
+          "name": "backup11",
+          "custom_name": "backup11",
+          "visible": false
+        },
+        {
+          "name": "backup12",
+          "custom_name": "backup12",
+          "visible": false
+        },
+        {
+          "name": "backup13",
+          "custom_name": "backup13",
+          "visible": false
+        },
+        {
+          "name": "backup14",
+          "custom_name": "backup14",
+          "visible": false
+        },
+        {
+          "name": "backup15_cn",
+          "custom_name": "backup15_cn",
+          "visible": false
+        },
+        {
+          "name": "backup15_raw",
+          "custom_name": "backup15_raw",
+          "visible": false
+        },
+        {
+          "name": "backup16_cn",
+          "custom_name": "backup16_cn",
+          "visible": false
+        },
+        {
+          "name": "backup16_raw",
+          "custom_name": "backup16_raw",
+          "visible": false
+        },
+        {
+          "name": "backup17_cn",
+          "custom_name": "backup17_cn",
+          "visible": false
+        },
+        {
+          "name": "backup17_raw",
+          "custom_name": "backup17_raw",
+          "visible": false
+        },
+        {
+          "name": "backup18_cn",
+          "custom_name": "backup18_cn",
+          "visible": false
+        },
+        {
+          "name": "backup18_raw",
+          "custom_name": "backup18_raw",
+          "visible": false
+        },
+        {
+          "name": "backup19_cn",
+          "custom_name": "backup19_cn",
+          "visible": false
+        },
+        {
+          "name": "backup19_raw",
+          "custom_name": "backup19_raw",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "line_id": "ssp1",
+      "sub_table": "ssp1",
+      "line_name": "SSP1#",
+      "display_name": "SSP1",
+      "group": "space-pouch",
+      "group_label": "太空包",
+      "order": 5,
+      "enabled": true,
+      "threshold_key": "ssp1",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "ssp1"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5024",
+        "devicePort": "5024"
+      },
+      "device": {
+        "device_name": "SSP1#",
+        "ip": "192.0.2.104",
+        "port": 502,
+        "derived_sub_table": "ssp1",
+        "group_name": "太空包"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "mbxh",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "silo",
+          "custom_name": "SILO",
+          "visible": true,
+          "role": "silo"
+        },
+        {
+          "name": "pj",
+          "custom_name": "品级",
+          "visible": true
+        },
+        {
+          "name": "lot",
+          "custom_name": "LOT NO.",
+          "visible": true,
+          "role": "lot"
+        },
+        {
+          "name": "bzb_cn",
+          "custom_name": "包装别(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cn",
+          "custom_name": "包装重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "fcz",
+          "custom_name": "复称值(kg)",
+          "visible": true
+        },
+        {
+          "name": "lzs_cn",
+          "custom_name": "零装数(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cumulative",
+          "custom_name": "合计重量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "tkbgys_cn",
+          "custom_name": "太空包供应商",
+          "visible": true
+        },
+        {
+          "name": "tkbgg_cn",
+          "custom_name": "太空包规格",
+          "visible": true
+        },
+        {
+          "name": "bclyl",
+          "custom_name": "包材领用量",
+          "visible": true
+        },
+        {
+          "name": "zbyl",
+          "custom_name": "栈板用量",
+          "visible": true
+        },
+        {
+          "name": "bsws_cn",
+          "custom_name": "保税/完税",
+          "visible": true
+        },
+        {
+          "name": "bznrsm_cn",
+          "custom_name": "包装内容说明",
+          "visible": true
+        },
+        {
+          "name": "tdg_cn",
+          "custom_name": "套袋工",
+          "visible": true
+        },
+        {
+          "name": "zkg_cn",
+          "custom_name": "扎口工",
+          "visible": true
+        },
+        {
+          "name": "xcg_cn",
+          "custom_name": "叉车工",
+          "visible": true
+        },
+        {
+          "name": "jdr_cn",
+          "custom_name": "监督人",
+          "visible": true
+        },
+        {
+          "name": "zbzg_cn",
+          "custom_name": "值班主管",
+          "visible": true
+        },
+        {
+          "name": "backup0",
+          "custom_name": "backup0",
+          "visible": false
+        },
+        {
+          "name": "backup1",
+          "custom_name": "backup1",
+          "visible": false
+        },
+        {
+          "name": "bzb_raw",
+          "custom_name": "bzb_raw",
+          "visible": false
+        },
+        {
+          "name": "bzzl_raw",
+          "custom_name": "bzzl_raw",
+          "visible": false
+        },
+        {
+          "name": "cal_zl",
+          "custom_name": "cal_zl",
+          "visible": false
+        },
+        {
+          "name": "lzs_raw",
+          "custom_name": "lzs_raw",
+          "visible": false
+        },
+        {
+          "name": "lot_raw",
+          "custom_name": "lot_raw",
+          "visible": false
+        },
+        {
+          "name": "silo_raw",
+          "custom_name": "silo_raw",
+          "visible": false
+        },
+        {
+          "name": "pj_raw",
+          "custom_name": "pj_raw",
+          "visible": false
+        },
+        {
+          "name": "bsws_raw",
+          "custom_name": "bsws_raw",
+          "visible": false
+        },
+        {
+          "name": "bznrsm_raw",
+          "custom_name": "bznrsm_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgys_raw",
+          "custom_name": "tkbgys_raw",
+          "visible": false
+        },
+        {
+          "name": "tdg_raw",
+          "custom_name": "tdg_raw",
+          "visible": false
+        },
+        {
+          "name": "zkg_raw",
+          "custom_name": "zkg_raw",
+          "visible": false
+        },
+        {
+          "name": "xcg_raw",
+          "custom_name": "xcg_raw",
+          "visible": false
+        },
+        {
+          "name": "jdr_raw",
+          "custom_name": "jdr_raw",
+          "visible": false
+        },
+        {
+          "name": "zbzg_raw",
+          "custom_name": "zbzg_raw",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_cn",
+          "custom_name": "ycwyc_cn",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_raw",
+          "custom_name": "ycwyc_raw",
+          "visible": false
+        },
+        {
+          "name": "backup3_cn",
+          "custom_name": "backup3_cn",
+          "visible": false
+        },
+        {
+          "name": "backup3_raw",
+          "custom_name": "backup3_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgg_raw",
+          "custom_name": "tkbgg_raw",
+          "visible": false
+        },
+        {
+          "name": "backup4",
+          "custom_name": "backup4",
+          "visible": false
+        },
+        {
+          "name": "lzscf",
+          "custom_name": "零装数触发",
+          "visible": false
+        },
+        {
+          "name": "backup5",
+          "custom_name": "backup5",
+          "visible": false
+        },
+        {
+          "name": "backup6",
+          "custom_name": "backup6",
+          "visible": false
+        },
+        {
+          "name": "backup7",
+          "custom_name": "backup7",
+          "visible": false
+        },
+        {
+          "name": "backup8",
+          "custom_name": "backup8",
+          "visible": false
+        },
+        {
+          "name": "backup9",
+          "custom_name": "backup9",
+          "visible": false
+        },
+        {
+          "name": "hj",
+          "custom_name": "hj",
+          "visible": false
+        },
+        {
+          "name": "backup11",
+          "custom_name": "backup11",
+          "visible": false
+        },
+        {
+          "name": "backup12",
+          "custom_name": "backup12",
+          "visible": false
+        },
+        {
+          "name": "backup13",
+          "custom_name": "backup13",
+          "visible": false
+        },
+        {
+          "name": "backup14",
+          "custom_name": "backup14",
+          "visible": false
+        },
+        {
+          "name": "backup15_cn",
+          "custom_name": "backup15_cn",
+          "visible": false
+        },
+        {
+          "name": "backup15_raw",
+          "custom_name": "backup15_raw",
+          "visible": false
+        },
+        {
+          "name": "backup16_cn",
+          "custom_name": "backup16_cn",
+          "visible": false
+        },
+        {
+          "name": "backup16_raw",
+          "custom_name": "backup16_raw",
+          "visible": false
+        },
+        {
+          "name": "backup17_cn",
+          "custom_name": "backup17_cn",
+          "visible": false
+        },
+        {
+          "name": "backup17_raw",
+          "custom_name": "backup17_raw",
+          "visible": false
+        },
+        {
+          "name": "backup18_cn",
+          "custom_name": "backup18_cn",
+          "visible": false
+        },
+        {
+          "name": "backup18_raw",
+          "custom_name": "backup18_raw",
+          "visible": false
+        },
+        {
+          "name": "backup19_cn",
+          "custom_name": "backup19_cn",
+          "visible": false
+        },
+        {
+          "name": "backup19_raw",
+          "custom_name": "backup19_raw",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "line_id": "ssp2",
+      "sub_table": "ssp2",
+      "line_name": "SSP2#",
+      "display_name": "SSP2",
+      "group": "space-pouch",
+      "group_label": "太空包",
+      "order": 6,
+      "enabled": true,
+      "threshold_key": "ssp2",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "ssp2"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5025",
+        "devicePort": "5025"
+      },
+      "device": {
+        "device_name": "SSP2#",
+        "ip": "192.0.2.105",
+        "port": 502,
+        "derived_sub_table": "ssp2",
+        "group_name": "太空包"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "mbxh",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "silo",
+          "custom_name": "SILO",
+          "visible": true,
+          "role": "silo"
+        },
+        {
+          "name": "pj",
+          "custom_name": "品级",
+          "visible": true
+        },
+        {
+          "name": "lot",
+          "custom_name": "LOT NO.",
+          "visible": true,
+          "role": "lot"
+        },
+        {
+          "name": "bzb_cn",
+          "custom_name": "包装别(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cn",
+          "custom_name": "包装重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "fcz",
+          "custom_name": "复称值(kg)",
+          "visible": true
+        },
+        {
+          "name": "lzs_cn",
+          "custom_name": "零装数(kg)",
+          "visible": true
+        },
+        {
+          "name": "bzzl_cumulative",
+          "custom_name": "合计重量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "tkbgys_cn",
+          "custom_name": "太空包供应商",
+          "visible": true
+        },
+        {
+          "name": "tkbgg_cn",
+          "custom_name": "太空包规格",
+          "visible": true
+        },
+        {
+          "name": "bclyl",
+          "custom_name": "包材领用量",
+          "visible": true
+        },
+        {
+          "name": "zbyl",
+          "custom_name": "栈板用量",
+          "visible": true
+        },
+        {
+          "name": "bsws_cn",
+          "custom_name": "保税/完税",
+          "visible": true
+        },
+        {
+          "name": "bznrsm_cn",
+          "custom_name": "包装内容说明",
+          "visible": true
+        },
+        {
+          "name": "tdg_cn",
+          "custom_name": "套袋工",
+          "visible": true
+        },
+        {
+          "name": "zkg_cn",
+          "custom_name": "扎口工",
+          "visible": true
+        },
+        {
+          "name": "xcg_cn",
+          "custom_name": "叉车工",
+          "visible": true
+        },
+        {
+          "name": "jdr_cn",
+          "custom_name": "监督人",
+          "visible": true
+        },
+        {
+          "name": "zbzg_cn",
+          "custom_name": "值班主管",
+          "visible": true
+        },
+        {
+          "name": "backup0",
+          "custom_name": "backup0",
+          "visible": false
+        },
+        {
+          "name": "backup1",
+          "custom_name": "backup1",
+          "visible": false
+        },
+        {
+          "name": "bzb_raw",
+          "custom_name": "bzb_raw",
+          "visible": false
+        },
+        {
+          "name": "bzzl_raw",
+          "custom_name": "bzzl_raw",
+          "visible": false
+        },
+        {
+          "name": "cal_zl",
+          "custom_name": "cal_zl",
+          "visible": false
+        },
+        {
+          "name": "lzs_raw",
+          "custom_name": "lzs_raw",
+          "visible": false
+        },
+        {
+          "name": "lot_raw",
+          "custom_name": "lot_raw",
+          "visible": false
+        },
+        {
+          "name": "silo_raw",
+          "custom_name": "silo_raw",
+          "visible": false
+        },
+        {
+          "name": "pj_raw",
+          "custom_name": "pj_raw",
+          "visible": false
+        },
+        {
+          "name": "bsws_raw",
+          "custom_name": "bsws_raw",
+          "visible": false
+        },
+        {
+          "name": "bznrsm_raw",
+          "custom_name": "bznrsm_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgys_raw",
+          "custom_name": "tkbgys_raw",
+          "visible": false
+        },
+        {
+          "name": "tdg_raw",
+          "custom_name": "tdg_raw",
+          "visible": false
+        },
+        {
+          "name": "zkg_raw",
+          "custom_name": "zkg_raw",
+          "visible": false
+        },
+        {
+          "name": "xcg_raw",
+          "custom_name": "xcg_raw",
+          "visible": false
+        },
+        {
+          "name": "jdr_raw",
+          "custom_name": "jdr_raw",
+          "visible": false
+        },
+        {
+          "name": "zbzg_raw",
+          "custom_name": "zbzg_raw",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_cn",
+          "custom_name": "ycwyc_cn",
+          "visible": false
+        },
+        {
+          "name": "ycwyc_raw",
+          "custom_name": "ycwyc_raw",
+          "visible": false
+        },
+        {
+          "name": "backup3_cn",
+          "custom_name": "backup3_cn",
+          "visible": false
+        },
+        {
+          "name": "backup3_raw",
+          "custom_name": "backup3_raw",
+          "visible": false
+        },
+        {
+          "name": "tkbgg_raw",
+          "custom_name": "tkbgg_raw",
+          "visible": false
+        },
+        {
+          "name": "backup4",
+          "custom_name": "backup4",
+          "visible": false
+        },
+        {
+          "name": "lzscf",
+          "custom_name": "零装数触发",
+          "visible": false
+        },
+        {
+          "name": "backup5",
+          "custom_name": "backup5",
+          "visible": false
+        },
+        {
+          "name": "backup6",
+          "custom_name": "backup6",
+          "visible": false
+        },
+        {
+          "name": "backup7",
+          "custom_name": "backup7",
+          "visible": false
+        },
+        {
+          "name": "backup8",
+          "custom_name": "backup8",
+          "visible": false
+        },
+        {
+          "name": "backup9",
+          "custom_name": "backup9",
+          "visible": false
+        },
+        {
+          "name": "hj",
+          "custom_name": "hj",
+          "visible": false
+        },
+        {
+          "name": "backup11",
+          "custom_name": "backup11",
+          "visible": false
+        },
+        {
+          "name": "backup12",
+          "custom_name": "backup12",
+          "visible": false
+        },
+        {
+          "name": "backup13",
+          "custom_name": "backup13",
+          "visible": false
+        },
+        {
+          "name": "backup14",
+          "custom_name": "backup14",
+          "visible": false
+        },
+        {
+          "name": "backup15_cn",
+          "custom_name": "backup15_cn",
+          "visible": false
+        },
+        {
+          "name": "backup15_raw",
+          "custom_name": "backup15_raw",
+          "visible": false
+        },
+        {
+          "name": "backup16_cn",
+          "custom_name": "backup16_cn",
+          "visible": false
+        },
+        {
+          "name": "backup16_raw",
+          "custom_name": "backup16_raw",
+          "visible": false
+        },
+        {
+          "name": "backup17_cn",
+          "custom_name": "backup17_cn",
+          "visible": false
+        },
+        {
+          "name": "backup17_raw",
+          "custom_name": "backup17_raw",
+          "visible": false
+        },
+        {
+          "name": "backup18_cn",
+          "custom_name": "backup18_cn",
+          "visible": false
+        },
+        {
+          "name": "backup18_raw",
+          "custom_name": "backup18_raw",
+          "visible": false
+        },
+        {
+          "name": "backup19_cn",
+          "custom_name": "backup19_cn",
+          "visible": false
+        },
+        {
+          "name": "backup19_raw",
+          "custom_name": "backup19_raw",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "line_id": "pbp",
+      "sub_table": "pbp",
+      "line_name": "PBP#",
+      "display_name": "PBP",
+      "group": "paper-bag",
+      "group_label": "纸袋",
+      "order": 7,
+      "enabled": true,
+      "threshold_key": "pbp",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "pbp"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5026",
+        "devicePort": "5026"
+      },
+      "device": {
+        "device_name": "PBP1",
+        "ip": "192.0.2.107",
+        "port": 502,
+        "derived_sub_table": "pbp1",
+        "group_name": "纸袋"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "xh",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "ggh_cn",
+          "custom_name": "规格号",
+          "visible": true,
+          "role": "spec"
+        },
+        {
+          "name": "bzb",
+          "custom_name": "包装别(kg)",
+          "visible": true
+        },
+        {
+          "name": "zdsjzl1",
+          "custom_name": "A称实际重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "zdsjzl2",
+          "custom_name": "B称实际重量(kg)",
+          "visible": true
+        },
+        {
+          "name": "lzs",
+          "custom_name": "零装数(kg)",
+          "visible": true
+        },
+        {
+          "name": "ab_cumulative",
+          "custom_name": "合计质量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "zzgys_cn",
+          "custom_name": "纸袋供应商",
+          "visible": true
+        },
+        {
+          "name": "zzgg_cn",
+          "custom_name": "纸袋规格",
+          "visible": true
+        },
+        {
+          "name": "bclyl",
+          "custom_name": "包材领用量",
+          "visible": true
+        },
+        {
+          "name": "zblx",
+          "custom_name": "栈板类型",
+          "visible": true
+        },
+        {
+          "name": "zbyl",
+          "custom_name": "栈板用量",
+          "visible": true
+        },
+        {
+          "name": "bsws_cn",
+          "custom_name": "保税/完税",
+          "visible": true
+        },
+        {
+          "name": "bzr_cn",
+          "custom_name": "包装人",
+          "visible": true
+        },
+        {
+          "name": "jdr_cn",
+          "custom_name": "监督人",
+          "visible": true
+        },
+        {
+          "name": "zbzg_cn",
+          "custom_name": "值班主管",
+          "visible": true
+        },
+        {
+          "name": "sjzl",
+          "custom_name": "sjzl",
+          "visible": false
+        },
+        {
+          "name": "hj",
+          "custom_name": "hj",
+          "visible": false
+        },
+        {
+          "name": "hj_cumulative",
+          "custom_name": "hj_cumulative",
+          "visible": false,
+          "role": "output_total"
+        },
+        {
+          "name": "backup0",
+          "custom_name": "backup0",
+          "visible": false
+        },
+        {
+          "name": "backup1",
+          "custom_name": "backup1",
+          "visible": false
+        },
+        {
+          "name": "backup2",
+          "custom_name": "backup2",
+          "visible": false
+        },
+        {
+          "name": "backup3",
+          "custom_name": "backup3",
+          "visible": false
+        },
+        {
+          "name": "backup4",
+          "custom_name": "backup4",
+          "visible": false
+        },
+        {
+          "name": "ggh_raw",
+          "custom_name": "ggh_raw",
+          "visible": false
+        },
+        {
+          "name": "zzgys_raw",
+          "custom_name": "zzgys_raw",
+          "visible": false
+        },
+        {
+          "name": "zzgg_raw",
+          "custom_name": "zzgg_raw",
+          "visible": false
+        },
+        {
+          "name": "bsws_raw",
+          "custom_name": "bsws_raw",
+          "visible": false
+        },
+        {
+          "name": "bzr_raw",
+          "custom_name": "bzr_raw",
+          "visible": false
+        },
+        {
+          "name": "jdr_raw",
+          "custom_name": "jdr_raw",
+          "visible": false
+        },
+        {
+          "name": "zbzg_raw",
+          "custom_name": "zbzg_raw",
+          "visible": false
+        },
+        {
+          "name": "backup5_cn",
+          "custom_name": "backup5_cn",
+          "visible": false
+        },
+        {
+          "name": "backup5_raw",
+          "custom_name": "backup5_raw",
+          "visible": false
+        },
+        {
+          "name": "backup6_cn",
+          "custom_name": "backup6_cn",
+          "visible": false
+        },
+        {
+          "name": "backup6_raw",
+          "custom_name": "backup6_raw",
+          "visible": false
+        },
+        {
+          "name": "backup7_cn",
+          "custom_name": "backup7_cn",
+          "visible": false
+        },
+        {
+          "name": "backup7_raw",
+          "custom_name": "backup7_raw",
+          "visible": false
+        },
+        {
+          "name": "backup8_cn",
+          "custom_name": "backup8_cn",
+          "visible": false
+        },
+        {
+          "name": "backup8_raw",
+          "custom_name": "backup8_raw",
+          "visible": false
+        },
+        {
+          "name": "backup9_cn",
+          "custom_name": "backup9_cn",
+          "visible": false
+        },
+        {
+          "name": "backup9_raw",
+          "custom_name": "backup9_raw",
+          "visible": false
+        },
+        {
+          "name": "backup10",
+          "custom_name": "backup10",
+          "visible": false
+        },
+        {
+          "name": "backup11",
+          "custom_name": "backup11",
+          "visible": false
+        },
+        {
+          "name": "backup12",
+          "custom_name": "backup12",
+          "visible": false
+        },
+        {
+          "name": "backup13",
+          "custom_name": "backup13",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        },
+        {
+          "name": "ab",
+          "custom_name": "ab",
+          "visible": false
+        },
+        {
+          "name": "zdzlwc1",
+          "custom_name": "zdzlwc1",
+          "visible": false
+        },
+        {
+          "name": "zdzlwc2",
+          "custom_name": "zdzlwc2",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "line_id": "thf",
+      "sub_table": "thf",
+      "line_name": "THF#",
+      "display_name": "THF",
+      "group": "filling",
+      "group_label": "灌装",
+      "order": 8,
+      "enabled": true,
+      "threshold_key": "thf",
+      "route": {
+        "group_dir": "space-pouch",
+        "slug": "thf"
+      },
+      "frontend": {
+        "deviceAddress": "d_127_0_0_1_5027",
+        "devicePort": "5027"
+      },
+      "device": {
+        "device_name": "THF",
+        "ip": "192.0.2.211",
+        "port": 502,
+        "derived_sub_table": "thf",
+        "group_name": "灌冲"
+      },
+      "columns": [
+        {
+          "name": "ts",
+          "custom_name": "日期时间",
+          "visible": true,
+          "role": "timestamp"
+        },
+        {
+          "name": "batch_id",
+          "custom_name": "批号",
+          "visible": true,
+          "role": "batch_id"
+        },
+        {
+          "name": "wcxh_cumulative",
+          "custom_name": "序号",
+          "visible": true,
+          "role": "serial"
+        },
+        {
+          "name": "lot",
+          "custom_name": "LOT NO.",
+          "visible": true,
+          "role": "lot"
+        },
+        {
+          "name": "gcjdz",
+          "custom_name": "灌冲静电值",
+          "visible": true
+        },
+        {
+          "name": "bzjsdz_cn",
+          "custom_name": "包装机设定值(kg)",
+          "visible": true
+        },
+        {
+          "name": "bztzl_cn",
+          "custom_name": "包装桶重量(kg)",
+          "visible": true,
+          "role": "output_total"
+        },
+        {
+          "name": "bzjcsz1_cn",
+          "custom_name": "包装机测试值(kg)1#",
+          "visible": true
+        },
+        {
+          "name": "bzjcsz2_cn",
+          "custom_name": "包装机测试值(kg)2#",
+          "visible": true
+        },
+        {
+          "name": "bzjcsz3_cn",
+          "custom_name": "包装机测试值(kg)3#",
+          "visible": true
+        },
+        {
+          "name": "bzjcsz4_cn",
+          "custom_name": "包装机测试值(kg)4#",
+          "visible": true
+        },
+        {
+          "name": "bclz",
+          "custom_name": "磅秤量值(kg)",
+          "visible": true
+        },
+        {
+          "name": "ttyw_cn",
+          "custom_name": "铁通(外观是否有油污、变形等)",
+          "visible": true
+        },
+        {
+          "name": "zbhg_cn",
+          "custom_name": "栈板是否符合规格要求",
+          "visible": true
+        },
+        {
+          "name": "kgxs_cn",
+          "custom_name": "开盖时检查内部是否有锈蚀",
+          "visible": true
+        },
+        {
+          "name": "bbr_cn",
+          "custom_name": "包装人",
+          "visible": true
+        },
+        {
+          "name": "bzjsdz_raw",
+          "custom_name": "bzjsdz_raw",
+          "visible": false
+        },
+        {
+          "name": "bztzl_raw",
+          "custom_name": "bztzl_raw",
+          "visible": false
+        },
+        {
+          "name": "bzjcsz1_raw",
+          "custom_name": "bzjcsz1_raw",
+          "visible": false
+        },
+        {
+          "name": "wcxh",
+          "custom_name": "完成信号",
+          "visible": false
+        },
+        {
+          "name": "bzjcsz2_raw",
+          "custom_name": "bzjcsz2_raw",
+          "visible": false
+        },
+        {
+          "name": "bzjcsz3_raw",
+          "custom_name": "bzjcsz3_raw",
+          "visible": false
+        },
+        {
+          "name": "bzjcsz4_raw",
+          "custom_name": "bzjcsz4_raw",
+          "visible": false
+        },
+        {
+          "name": "lot_raw",
+          "custom_name": "lot_raw",
+          "visible": false
+        },
+        {
+          "name": "ttyw_raw",
+          "custom_name": "ttyw_raw",
+          "visible": false
+        },
+        {
+          "name": "zbhg_raw",
+          "custom_name": "zbhg_raw",
+          "visible": false
+        },
+        {
+          "name": "kgxs_raw",
+          "custom_name": "kgxs_raw",
+          "visible": false
+        },
+        {
+          "name": "bbr_raw",
+          "custom_name": "bbr_raw",
+          "visible": false
+        },
+        {
+          "name": "backup0_cn",
+          "custom_name": "backup0_cn",
+          "visible": false
+        },
+        {
+          "name": "backup0_raw",
+          "custom_name": "backup0_raw",
+          "visible": false
+        },
+        {
+          "name": "device_id",
+          "custom_name": "device_id",
+          "visible": false
+        },
+        {
+          "name": "ip_addr",
+          "custom_name": "ip_addr",
+          "visible": false
+        },
+        {
+          "name": "port_num",
+          "custom_name": "port_num",
+          "visible": false
+        },
+        {
+          "name": "device_name",
+          "custom_name": "device_name",
+          "visible": false
+        },
+        {
+          "name": "device_type",
+          "custom_name": "device_type",
+          "visible": false
+        },
+        {
+          "name": "location",
+          "custom_name": "location",
+          "visible": false
+        },
+        {
+          "name": "description",
+          "custom_name": "description",
+          "visible": false
+        },
+        {
+          "name": "manufacturer",
+          "custom_name": "manufacturer",
+          "visible": false
+        },
+        {
+          "name": "model",
+          "custom_name": "model",
+          "visible": false
+        },
+        {
+          "name": "protocol",
+          "custom_name": "protocol",
+          "visible": false
+        },
+        {
+          "name": "group_name",
+          "custom_name": "group_name",
+          "visible": false
+        }
+      ]
+    }
+  ]
+}

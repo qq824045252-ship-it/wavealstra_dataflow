@@ -1,0 +1,39 @@
+# ===== 可再生依赖/构建产物 =====
+node_modules/
+.venv/
+venv/
+env/
+.turbo/
+.uv-cache/
+dist/
+dist_new/
+build/
+build_new/
+_internal/
+__pycache__/
+*.py[cod]
+*.spec.bak
+
+# ===== 运行时输出 =====
+reports/
+reports1/
+logs/
+log/
+*.log
+*.dmp
+test_output.txt
+_ui_shots/
+
+# ===== 打包/安装产物 =====
+*.exe
+*.rar
+*.zip
+nginx-*/
+nssm-*/
+*.msi
+
+# ===== 其他 =====
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini

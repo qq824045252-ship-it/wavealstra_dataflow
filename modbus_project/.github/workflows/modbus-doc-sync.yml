@@ -1,0 +1,30 @@
+name: ModbusToDB Docs Sync
+
+on:
+  pull_request:
+    paths:
+      - "ModbusToDB/**"
+  push:
+    paths:
+      - "ModbusToDB/**"
+
+jobs:
+  check-doc-sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+
+      - name: Check docs sync on push
+        if: github.event_name == 'push'
+        run: uv run python ModbusToDB/tools/check_docs_sync.py --from-ref "${{ github.event.before }}" --to-ref "${{ github.sha }}"
+
+      - name: Check docs sync on pull request
+        if: github.event_name == 'pull_request'
+        run: uv run python ModbusToDB/tools/check_docs_sync.py --from-ref "${{ github.event.pull_request.base.sha }}" --to-ref "${{ github.sha }}"

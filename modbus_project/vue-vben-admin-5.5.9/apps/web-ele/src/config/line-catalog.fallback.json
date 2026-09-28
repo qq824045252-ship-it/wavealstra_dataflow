@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "schema": "line_catalog_fallback/v1",
+  "description": "由 catalog sync 生成的前端 FALLBACK 快照；production-lines.ts 可对照，不自动改 TS",
+  "generated_at": "2026-08-03T08:55:49",
+  "lines": [
+    {
+      "displayName": "CP5-1",
+      "lineName": "CP5-1#",
+      "subTable": "cp5_1",
+      "lineId": "cp5_1",
+      "deviceAddress": "d_127_0_0_1_5020",
+      "devicePort": "5020",
+      "group": "space-pouch",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "displayName": "CP5-2",
+      "lineName": "CP5-2#",
+      "subTable": "cp5_2",
+      "lineId": "cp5_2",
+      "deviceAddress": "d_127_0_0_1_5021",
+      "devicePort": "5021",
+      "group": "space-pouch",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "displayName": "CP5-3",
+      "lineName": "CP5-3#",
+      "subTable": "cp5_3",
+      "lineId": "cp5_3",
+      "deviceAddress": "d_127_0_0_1_5022",
+      "devicePort": "5022",
+      "group": "space-pouch",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "displayName": "CP3",
+      "lineName": "CP3#",
+      "subTable": "cp3",
+      "lineId": "cp3",
+      "deviceAddress": "d_127_0_0_1_5023",
+      "devicePort": "5023",
+      "group": "space-pouch",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "displayName": "SSP1",
+      "lineName": "SSP1#",
+      "subTable": "ssp1",
+      "lineId": "ssp1",
+      "deviceAddress": "d_127_0_0_1_5024",
+      "devicePort": "5024",
+      "group": "space-pouch",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "displayName": "SSP2",
+      "lineName": "SSP2#",
+      "subTable": "ssp2",
+      "lineId": "ssp2",
+      "deviceAddress": "d_127_0_0_1_5025",
+      "devicePort": "5025",
+      "group": "space-pouch",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "displayName": "PBP",
+      "lineName": "PBP#",
+      "subTable": "pbp",
+      "lineId": "pbp",
+      "deviceAddress": "d_127_0_0_1_5026",
+      "devicePort": "5026",
+      "group": "paper-bag",
+      "order": 7,
+      "enabled": true
+    },
+    {
+      "displayName": "THF",
+      "lineName": "THF#",
+      "subTable": "thf",
+      "lineId": "thf",
+      "deviceAddress": "d_127_0_0_1_5027",
+      "devicePort": "5027",
+      "group": "filling",
+      "order": 8,
+      "enabled": true
+    }
+  ]
+}

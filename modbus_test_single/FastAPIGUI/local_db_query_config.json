@@ -1,0 +1,653 @@
+{
+  "api_server": {
+    "ip": "192.0.2.120",
+    "port": 8000
+  },
+  "database": {
+    "ip": "192.0.2.121",
+    "port": 6030
+  },
+  "line_to_sub_table_mapping": {
+    "BBPM-1#": "bbpm_1"
+  },
+  "tables": [
+    {
+      "database_name": "modbusdb",
+      "super_table": "template_2309d485",
+      "sub_table": "bbpm_1",
+      "timestamp_column": "ts",
+      "limit": 100,
+      "columns": [
+        {
+          "name": "ts",
+          "visible": true,
+          "custom_name": "日期时间"
+        },
+        {
+          "name": "batch_id",
+          "visible": true,
+          "custom_name": "批号"
+        },
+        {
+          "name": "mbxh",
+          "visible": true,
+          "custom_name": "序号"
+        },
+        {
+          "name": "silo",
+          "visible": true,
+          "custom_name": "SILO"
+        },
+        {
+          "name": "pj",
+          "visible": true,
+          "custom_name": "品级"
+        },
+        {
+          "name": "bzb_cn",
+          "visible": true,
+          "custom_name": "包装别(kg)"
+        },
+        {
+          "name": "lot",
+          "visible": true,
+          "custom_name": "LOT NO."
+        },
+        {
+          "name": "bzzl_cn",
+          "visible": true,
+          "custom_name": "包装重量(kg)"
+        },
+        {
+          "name": "fcz",
+          "visible": true,
+          "custom_name": "复称值(kg)"
+        },
+        {
+          "name": "lzs_cn",
+          "visible": true,
+          "custom_name": "零装数(kg)"
+        },
+        {
+          "name": "bzzl_cumulative",
+          "visible": true,
+          "custom_name": "合计质量(kg)"
+        },
+        {
+          "name": "tkbgys_cn",
+          "visible": true,
+          "custom_name": "太空包供应商"
+        },
+        {
+          "name": "tkbgg_cn",
+          "visible": true,
+          "custom_name": "太空包规格"
+        },
+        {
+          "name": "bclyl",
+          "visible": true,
+          "custom_name": "包材领用量"
+        },
+        {
+          "name": "zbyl",
+          "visible": true,
+          "custom_name": "栈板用量"
+        },
+        {
+          "name": "bsws_cn",
+          "visible": true,
+          "custom_name": "保税/完税"
+        },
+        {
+          "name": "bznrsm_cn",
+          "visible": true,
+          "custom_name": "包装内容说明"
+        },
+        {
+          "name": "tdg_cn",
+          "visible": true,
+          "custom_name": "套袋工"
+        },
+        {
+          "name": "zkg_cn",
+          "visible": true,
+          "custom_name": "扎口工"
+        },
+        {
+          "name": "xcg_cn",
+          "visible": true,
+          "custom_name": "叉车工"
+        },
+        {
+          "name": "jdr_cn",
+          "visible": true,
+          "custom_name": "监督人"
+        },
+        {
+          "name": "zbzg_cn",
+          "visible": true,
+          "custom_name": "值班主管"
+        },
+        {
+          "name": "backup0",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup1",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "bzb_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "bzzl_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "cal_zl",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "lzs_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "lot_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "silo_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "pj_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "bsws_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "bznrsm_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "tkbgys_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "tdg_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "zkg_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "xcg_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "jdr_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "zbzg_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "ycwyc_cn",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "ycwyc_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup3_cn",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup3_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "tkbgg_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup4",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "lzscf",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup5",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup6",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup7",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup8",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup9",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "hj",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup11",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup12",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup13",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup14",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup15_cn",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup15_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup16_cn",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup16_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup17_cn",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup17_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup18_cn",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup18_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup19_cn",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "backup19_raw",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "device_id",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "ip_addr",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "port_num",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "device_name",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "device_type",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "location",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "description",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "manufacturer",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "model",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "protocol",
+          "visible": false,
+          "custom_name": ""
+        },
+        {
+          "name": "group_name",
+          "visible": false,
+          "custom_name": ""
+        }
+      ],
+      "type": "normal"
+    },
+    {
+      "database_name": "modbusdb",
+      "super_table": "alerts",
+      "sub_table": "alerts",
+      "timestamp_column": "ts",
+      "limit": 100,
+      "columns": [
+        {
+          "name": "ts",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "alert_id",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "production_line",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "alert_type",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "title",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "message",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "field_name",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "field_value",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "threshold_config",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "is_read",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "created_at",
+          "visible": true,
+          "custom_name": ""
+        }
+      ],
+      "type": "normal"
+    },
+    {
+      "database_name": "modbusdb",
+      "super_table": "system_monitor",
+      "sub_table": "system_monitor",
+      "timestamp_column": "ts",
+      "limit": 100,
+      "columns": [
+        {
+          "name": "ts",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "cpu_usage",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "memory_usage",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "memory_used_gb",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "swap_usage",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "disk_usage",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "uptime_hours",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "process_count",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "load_1min",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "network_sent_mbps",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "network_recv_mbps",
+          "visible": true,
+          "custom_name": ""
+        }
+      ],
+      "type": "normal"
+    },
+    {
+      "database_name": "modbusdb",
+      "super_table": "modbus_monitor",
+      "sub_table": "modbus_monitor",
+      "timestamp_column": "ts",
+      "limit": 100,
+      "columns": [
+        {
+          "name": "ts",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "data_buffer_size",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "collection_cycles",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "data_points_total",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "device_read_errors",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "db_insert_success",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "db_insert_failures",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "active_devices",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "buffer_full_alerts",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "devices_online",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "avg_collection_time",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "data_insert_rate",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "deduplication_skip_rate",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "deduplication_skipped",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "deduplication_stored",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "deduplication_cache_size",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "global_deduplication_skip_rate",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "global_deduplication_skipped",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "global_deduplication_stored",
+          "visible": true,
+          "custom_name": ""
+        },
+        {
+          "name": "global_deduplication_device_count",
+          "visible": true,
+          "custom_name": ""
+        }
+      ],
+      "type": "normal"
+    }
+  ],
+  "merged_tables": [],
+  "version": "2.0",
+  "last_modified": "2026-01-20 14:26:22"
+}
