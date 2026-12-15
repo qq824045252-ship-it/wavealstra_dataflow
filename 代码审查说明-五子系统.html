@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>五子系统代码审查 · 易读版</title>
+<style>
+  :root{
+    --ink:#1a202c;
+    --ink-2:#3d4757;
+    --ink-3:#6b7688;
+    --line:#dbe1ea;
+    --bg:#f5f7fa;
+    --paper:#ffffff;
+    --p0:#c0392b;
+    --p0-bg:#fdf1ef;
+    --p1:#b7791f;
+    --p1-bg:#fdf8ec;
+    --p2:#3b6ea5;
+    --p2-bg:#eff5fb;
+    --ok:#276749;
+    --ok-bg:#eef8f0;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
+    font-size:18px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:44px 26px 90px;}
+
+  /* ---------- 头部 ---------- */
+  .hero{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:38px 40px 34px;
+    box-shadow:0 2px 10px rgba(26,32,44,.05);
+  }
+  .kicker{
+    display:inline-block;
+    font-size:15px;
+    letter-spacing:.06em;
+    color:var(--ink-3);
+    background:#eef1f6;
+    border-radius:999px;
+    padding:5px 16px;
+    margin-bottom:18px;
+  }
+  h1{
+    font-size:38px;
+    line-height:1.35;
+    margin:0 0 14px;
+    letter-spacing:-.01em;
+  }
+  .lede{
+    font-size:21px;
+    line-height:1.75;
+    color:var(--ink-2);
+    margin:0;
+    max-width:44em;
+  }
+
+  /* ---------- 三分钟版 ---------- */
+  .triage{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin:26px 0 0;
+  }
+  .tri{
+    border-radius:14px;
+    padding:22px 22px 20px;
+    border:1px solid var(--line);
+    background:var(--paper);
+  }
+  .tri.red{border-top:6px solid var(--p0);}
+  .tri.amber{border-top:6px solid var(--p1);}
+  .tri.blue{border-top:6px solid var(--p2);}
+  .tri .num{
+    font-size:44px;
+    font-weight:800;
+    line-height:1;
+    letter-spacing:-.03em;
+  }
+  .tri .num .unit{
+    font-size:20px;
+    font-weight:700;
+    margin-left:7px;
+    letter-spacing:0;
+  }
+  .tri.red .num{color:var(--p0);}
+  .tri.amber .num{color:var(--p1);}
+  .tri.blue .num{color:var(--p2);}
+  .tri .cap{
+    font-size:19px;
+    font-weight:700;
+    margin:8px 0 6px;
+    line-height:1.5;
+  }
+  .tri .sub{font-size:16px;color:var(--ink-3);line-height:1.65;}
+
+  /* ---------- 跳转 ---------- */
+  .jump{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:22px 0 0;
+  }
+  .jump a{
+    display:inline-block;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:700;
+    color:var(--ink);
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:12px 20px;
+  }
+  .jump a:hover{border-color:var(--ink-3);}
+  .jump a .dot{
+    display:inline-block;width:10px;height:10px;border-radius:50%;
+    margin-right:9px;vertical-align:1px;
+  }
+  .jump a.r .dot{background:var(--p0);}
+  .jump a.a .dot{background:var(--p1);}
+  .jump a.b .dot{background:var(--p2);}
+
+  /* ---------- 图例 ---------- */
+  .legend{
+    margin:30px 0 0;
+    background:#eef1f6;
+    border-radius:14px;
+    padding:20px 24px;
+  }
+  .legend h2{
+    font-size:16px;
+    letter-spacing:.08em;
+    color:var(--ink-3);
+    margin:0 0 12px;
+    font-weight:700;
+  }
+  .legend ul{margin:0;padding-left:0;list-style:none;}
+  .legend li{font-size:16.5px;line-height:1.9;color:var(--ink-2);}
+  .tag{
+    display:inline-block;
+    font-size:14px;
+    font-weight:700;
+    border-radius:7px;
+    padding:2px 10px;
+    margin-right:8px;
+    vertical-align:1px;
+  }
+  .tag.red{color:#8c2a20;background:#f7d9d4;}
+  .tag.amber{color:#7d5311;background:#f6e6c4;}
+  .tag.blue{color:#28496d;background:#d8e6f5;}
+  .tag.green{color:#1f5135;background:#d5ecdc;}
+
+  /* ---------- 分区 ---------- */
+  section{margin-top:64px;}
+  .sec-head{
+    display:flex;
+    align-items:flex-start;
+    gap:18px;
+    margin-bottom:8px;
+  }
+  .sec-badge{
+    flex:0 0 auto;
+    width:56px;height:56px;
+    border-radius:14px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:24px;font-weight:800;
+    color:#fff;
+  }
+  .sec-badge.red{background:var(--p0);}
+  .sec-badge.amber{background:var(--p1);}
+  .sec-badge.blue{background:var(--p2);}
+  h2.sec-title{
+    font-size:30px;
+    line-height:1.4;
+    margin:0;
+    letter-spacing:-.01em;
+  }
+  .sec-sub{
+    font-size:19px;
+    color:var(--ink-2);
+    margin:10px 0 0;
+    padding-left:74px;
+  }
+  .group-label{
+    font-size:15px;
+    font-weight:800;
+    letter-spacing:.08em;
+    color:var(--ink-3);
+    margin:38px 0 14px;
+    padding-bottom:8px;
+    border-bottom:2px solid var(--line);
+  }
+
+  /* ---------- 问题卡 ---------- */
+  .card{
+    position:relative;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-left:7px solid var(--line);
+    border-radius:14px;
+    padding:24px 28px 22px;
+    margin-bottom:16px;
+    box-shadow:0 1px 4px rgba(26,32,44,.04);
+  }
+  .card.red{border-left-color:var(--p0);}
+  .card.amber{border-left-color:var(--p1);}
+  .card.blue{border-left-color:var(--p2);}
+  .card h3{
+    font-size:22px;
+    line-height:1.55;
+    margin:0 0 12px;
+    padding-right:96px;
+  }
+  .card .idx{
+    position:absolute;
+    top:20px;right:24px;
+    font-size:15px;
+    font-weight:800;
+    color:var(--ink-3);
+    background:#eef1f6;
+    border-radius:8px;
+    padding:3px 11px;
+  }
+  .row{
+    display:grid;
+    grid-template-columns:88px 1fr;
+    gap:14px;
+    margin-top:11px;
+    align-items:start;
+  }
+  .row .k{
+    font-size:16px;
+    font-weight:800;
+    color:var(--ink-3);
+    padding-top:1px;
+  }
+  .row .v{font-size:18px;line-height:1.8;color:var(--ink-2);}
+  .row .v strong{color:var(--ink);}
+  code{
+    font-family:"Cascadia Mono","Consolas","SFMono-Regular",monospace;
+    font-size:14.5px;
+    background:#eef1f6;
+    border-radius:6px;
+    padding:2px 7px;
+    color:#2a3b52;
+    overflow-wrap:anywhere;
+  }
+  .fix{
+    margin-top:16px;
+    background:var(--ok-bg);
+    border-radius:10px;
+    padding:14px 18px;
+    font-size:17.5px;
+    line-height:1.75;
+    color:#1f5135;
+  }
+  .fix b{color:#164026;}
+  .chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    font-size:14.5px;
+    font-weight:700;
+    color:var(--ink-3);
+    background:#f0f3f7;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:3px 12px;
+  }
+
+  /* ---------- 表格（仅修复计划） ---------- */
+  .plan{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+  }
+  .plan-row{
+    display:grid;
+    grid-template-columns:110px 1fr 1fr;
+    gap:20px;
+    padding:20px 24px;
+    border-bottom:1px solid var(--line);
+    align-items:start;
+  }
+  .plan-row:last-child{border-bottom:none;}
+  .plan-row .when{font-size:17px;font-weight:800;color:var(--ink);}
+  .plan-row .what{font-size:17.5px;line-height:1.75;color:var(--ink-2);}
+  .plan-row .how{font-size:16px;line-height:1.75;color:var(--ink-3);}
+  .plan-row:nth-child(odd){background:#fbfcfe;}
+
+  /* ---------- 命令块 ---------- */
+  pre{
+    background:#1f2937;
+    color:#e5edf7;
+    border-radius:12px;
+    padding:20px 22px;
+    font-family:"Cascadia Mono","Consolas",monospace;
+    font-size:14.5px;
+    line-height:1.85;
+    overflow-x:auto;
+    margin:16px 0 0;
+  }
+  pre .c{color:#8fa3bd;}
+
+  /* ---------- 图 ---------- */
+  .figure{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:22px 18px 12px;
+    margin-top:18px;
+  }
+  .figure svg{width:100%;height:auto;display:block;}
+  .figure figcaption{
+    font-size:16px;
+    color:var(--ink-3);
+    text-align:center;
+    padding:10px 10px 4px;
+    line-height:1.7;
+  }
+
+  /* ---------- 折叠 ---------- */
+  details{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:0;
+    margin-top:14px;
+    overflow:hidden;
+  }
+  summary{
+    cursor:pointer;
+    list-style:none;
+    padding:20px 26px;
+    font-size:19px;
+    font-weight:700;
+    position:relative;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"展开";
+    position:absolute;right:26px;top:22px;
+    font-size:15px;font-weight:700;color:var(--ink-3);
+    background:#eef1f6;border-radius:8px;padding:2px 12px;
+  }
+  details[open] summary::after{content:"收起";}
+  details .inner{padding:0 26px 24px;}
+
+  /* ---------- 结尾 ---------- */
+  .note{
+    margin-top:26px;
+    background:#eef1f6;
+    border-radius:14px;
+    padding:24px 28px;
+    font-size:17.5px;
+    line-height:1.85;
+    color:var(--ink-2);
+  }
+  .note b{color:var(--ink);}
+  footer{
+    margin-top:56px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    font-size:15.5px;
+    color:var(--ink-3);
+    line-height:1.8;
+  }
+
+  @media (max-width:760px){
+    body{font-size:17px;}
+    .wrap{padding:26px 16px 60px;}
+    .hero{padding:26px 22px;}
+    h1{font-size:29px;}
+    .lede{font-size:19px;}
+    .triage{grid-template-columns:1fr;}
+    .row{grid-template-columns:1fr;gap:2px;}
+    .row .k{font-size:15px;}
+    .card{padding:20px 20px 18px;}
+    .card h3{font-size:20px;padding-right:70px;}
+    .sec-sub{padding-left:0;}
+    h2.sec-title{font-size:25px;}
+    .plan-row{grid-template-columns:1fr;gap:6px;}
+  }
+  @media print{
+    body{background:#fff;font-size:12pt;}
+    .wrap{max-width:none;padding:0;}
+    .card,.hero,.plan,.figure{box-shadow:none;break-inside:avoid;}
+    .jump{display:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= 头部 ================= -->
+  <header class="hero">
+    <div class="kicker">代码审查 · 五子系统 · 只读审查</div>
+    <h1>你的系统能跑，<br>但有 3 类问题正在悄悄发生</h1>
+    <p class="lede">
+      这份文档把 10 份代码审查报告压缩成能读懂的样子。<br>
+      不用记技术细节，只要记住：<b>哪些会丢数据、哪些会被攻击、哪些只是慢</b>。
+    </p>
+
+    <div class="triage">
+      <div class="tri red">
+        <div class="num">3<span class="unit">处</span></div>
+        <div class="cap">别人不登录就能改你的系统</div>
+        <div class="sub">密码写在代码里 · 接口不查登录 · 报表能执行代码</div>
+      </div>
+      <div class="tri amber">
+        <div class="num">6<span class="unit">处</span></div>
+        <div class="cap">数据正在悄悄变错</div>
+        <div class="sub">备注写不进去 · 密码被重置 · 数值被清零 · 旧值冒充新值</div>
+      </div>
+      <div class="tri blue">
+        <div class="num">3<span class="unit">处</span></div>
+        <div class="cap">看起来成功，其实没生效</div>
+        <div class="sub">批量删除删 0 条 · 告警不重试 · 一个数字卡死界面</div>
+      </div>
+    </div>
+
+    <nav class="jump">
+      <a class="r" href="#p0"><span class="dot"></span>先看严重问题</a>
+      <a class="a" href="#p1"><span class="dot"></span>再看性能与稳定</a>
+      <a class="b" href="#p2"><span class="dot"></span>最后看长期债务</a>
+      <a class="b" href="#plan"><span class="dot"></span>直接看怎么修</a>
+    </nav>
+  </header>
+
+  <!-- ================= 图例 ================= -->
+  <div class="legend">
+    <h2>怎么读这份文档</h2>
+    <ul>
+      <li><span class="tag red">严重</span>会丢数据、会被攻击、功能已经失效 —— 建议今天就修。</li>
+      <li><span class="tag amber">中等</span>会卡、会慢、跑久了会停 —— 本周内修。</li>
+      <li><span class="tag blue">债务</span>现在不疼，但以后每改一次都更贵 —— 排期修。</li>
+      <li>每张卡里的 <code>路径:行号</code> 是证据位置，可以直接拿给开发看。</li>
+      <li>「人话」是给非开发的解释，「怎么修」是给开发的动作。</li>
+    </ul>
+  </div>
+
+  <!-- ================= P0 ================= -->
+  <section id="p0">
+    <div class="sec-head">
+      <div class="sec-badge red">!</div>
+      <h2 class="sec-title">第一类：会丢数据、会被攻击</h2>
+    </div>
+    <p class="sec-sub">
+      这一类不需要“优化”，它们已经是事故。先修这里，其他都往后排。
+    </p>
+
+    <!-- A 组 -->
+    <div class="group-label">A 组 · 谁能进你的系统</div>
+
+    <article class="card red">
+      <span class="idx">A1</span>
+      <h3>SSH 密码写在代码里，配置文件反而是摆设</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        生产服务器的账号密码，既存在于仓库里的 <code>ssh.json</code>，又写死在主程序里。
+        更糟的是：程序根本没有读 <code>ssh.json</code>，所以运维改文件不会生效，只能改源码。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/ssh.json:4-5</code> ·
+        <code>ModbusToDB/Modbus_Tool.py:3522-3535</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>把凭据从仓库删掉并加入 .gitignore；程序改成读环境变量或系统密钥库，读不到就报错退出；把空实现的 <code>load_ssh_config()</code> 真正实现。</div>
+      <div class="chips"><span class="chip">影响：服务器被登录</span><span class="chip">难度：低</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">A2</span>
+      <h3>所有人都不用登录，就能删告警、改阈值</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        系统有登录页，也写了鉴权代码，但<b>没有任何一个业务接口真的去检查登录</b>。
+        同时跨域设置是全开的。结果：同一个车间网里的任何一台电脑、甚至任何网页，都能直接调用接口。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>Fastapi/authentication.py:14</code>（密钥还是占位符）·
+        <code>Fastapi/authentication.py:19-44</code>（三个账号口令都是 123456）·
+        <code>Fastapi/run_fastapi.py:106</code>（跨域全开）·
+        <code>Fastapi/api/*.py</code>（0 处鉴权依赖）
+      </div></div>
+      <div class="fix"><b>怎么修：</b>把“必须登录”挂到所有业务路由上（登录和健康检查除外）；密钥改环境变量，缺失就拒绝启动；默认账号改成哈希口令并强制改密；跨域只允许前端实际地址。</div>
+      <div class="chips"><span class="chip">影响：越权改配置</span><span class="chip">难度：中</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">A3</span>
+      <h3>报表里能执行任意代码，还能读任意文件</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        报表的“计算公式”是用 <code>eval()</code> 直接执行的，而公式里会塞进数据库里的文字。
+        只要某个批号或备注里写了代码，它就会被执行。另外报表下载/删除的文件名没做校验，可以用 <code>../</code> 读到配置文件，甚至写文件到任意目录。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>Fastapi/api/reports.py:773</code> ·
+        <code>Fastapi/api/reports.py:1027</code> ·
+        <code>Fastapi/api/reports.py:1209</code> ·
+        <code>Fastapi/api/threshold.py:17</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>删掉 <code>eval</code>，改成白名单表达式求值；文件路径先取文件名再限制在报表目录内；阈值文件名加字符白名单。</div>
+      <div class="chips"><span class="chip">影响：服务器被控</span><span class="chip">难度：中</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <!-- B 组 -->
+    <div class="group-label">B 组 · 数据正在变错</div>
+
+    <article class="card red">
+      <span class="idx">B1</span>
+      <h3>“备注”写到了按钮上，你的备注从来没保存过</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        配置表里“备注”是第 10 列，程序却去读第 9 列 —— 那一列是“四则运算”按钮。
+        所以保存下来的备注是按钮文字“配置运算”。这不是理论问题：<b>仓库里真实的配置文件已经被污染了</b>。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_config_tool/widgets/register_table.py:651</code> ·
+        实际配置里出现 <code>"note": "配置运算"</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>把列号从 9 改成 10；列号改成常量；已有配置做一次性清洗（把按钮文字当备注的清空）。</div>
+      <div class="chips"><span class="chip">影响：配置信息丢失</span><span class="chip">难度：极低（1 行）</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">B2</span>
+      <h3>在配置工具点一次“保存”，数据库密码就被重置</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        保存配置时只写了数据库的地址和库名，把用户名、密码丢了。
+        采集器读不到就回落到默认的 <code>root / CHANGE_ME</code>。也就是说，现场改过的安全口令，被一次保存操作打回默认。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_config_tool/main.py:1657-1662</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>保存时以读进来的原始配置为底，只覆盖自己负责的字段，不要从零重建整个结构。</div>
+      <div class="chips"><span class="chip">影响：连接身份被降级</span><span class="chip">难度：低</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">B3</span>
+      <h3>配置下拉框能选到别的系统的文件，一保存就覆盖掉</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        文件名下拉框把目录里所有 <code>.json</code> 都列出来了，包括 SSH 配置、备份文件，甚至模拟器那套完全不同格式的配置。
+        选中后点保存，会用采集器的格式整个覆盖原文件 —— 另一子系统的配置当场消失。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_config_tool/main.py:546-554</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>下拉只列 <code>modbus_config*.json</code>；加载时校验文件格式，不符合就拒绝；保存前记录文件指纹，变了就提示。</div>
+      <div class="chips"><span class="chip">影响：整份配置被销毁</span><span class="chip">难度：低</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">B4</span>
+      <h3>模拟器的“字符串长度”和采集器理解不一样，数值被周期清零</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        同一个 <code>length</code>：模拟器当成“占几个寄存器”，采集器当成“几个字节”。
+        生产的模拟器配置没跟着改，结果 THF 产线有 6 处地址重叠：字符串每刷新一次，就把旁边的“灌充静电值”写成 0，下一轮再被写回真值 —— 入库数据在 0 和真值之间跳。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>analog_data/models.py:86-98</code> ·
+        <code>ModbusToDB/modbus_collector/utils.py:164-179</code> ·
+        <code>analog_data/modbus_config.json</code>（THF 未迁移）
+      </div></div>
+      <div class="fix"><b>怎么修：</b>把模拟器配置里 THF 的 Lot No 长度改 6、其余 5 个字符串改 2；加载配置时发现地址重叠直接拒绝启动；加一条“模拟器长度 × 2 等于采集端字节数”的测试。</div>
+      <div class="chips"><span class="chip">影响：生产数据错值</span><span class="chip">难度：低</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">B5</span>
+      <h3>设备掉线时，用旧数据冒充新数据写进库</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        采集失败时，程序会把“上一次读到的值”配上当前时间再写一遍。
+        这个开关默认是开的，9 台设备全开了。结果：掉线期间库里看起来一直有数据，前端和报表都把它当真实采样点统计。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_collector/error_recovery.py:36</code> ·
+        <code>ModbusToDB/modbus_collector/main.py:653-660</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>默认关掉；真要补写就限制频率（比如每设备每分钟 1 次）；补写必须带“读失败”标记列，前端查询要按它过滤。</div>
+      <div class="chips"><span class="chip">影响：统计数据失真</span><span class="chip">难度：低</span><span class="chip">本周</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">B6</span>
+      <h3>累计量一重置就跳满量程，计数器回绕还会丢数</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        累计值有两种错：一是计数器从 65535 回到 0 时，程序当成“负增长”直接跳过，这一段就永久丢了；
+        二是每次批号/阈值重置后，程序把“当前读数”当成“增量”加进去 —— 比如计数器停在 123456，重置后累计直接多 123456。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_collector/processing/accumulation.py:114-127</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>按寄存器位宽处理回绕；重置后的第一帧只建立基线、不累加；把“设备复位”和“正常回绕”分开计数并告警。</div>
+      <div class="chips"><span class="chip">影响：计量口径错误</span><span class="chip">难度：中</span><span class="chip">本周</span></div>
+    </article>
+
+    <!-- C 组 -->
+    <div class="group-label">C 组 · 看起来成功，其实没生效</div>
+
+    <article class="card red">
+      <span class="idx">C1</span>
+      <h3>“批量删除告警”永远删 0 条，但会提示成功</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        后端先注册了“删除单条告警”，后注册“批量删除”。请求 <code>DELETE /api/alerts/batch</code> 时，会被当成“删除 id 叫 batch 的那一条”，查到 0 行，然后返回成功。
+        前端弹“删除成功”，用户以为删完了。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>Fastapi/api/alerts.py:660</code>（先注册）·
+        <code>Fastapi/api/alerts.py:786</code>（后注册）
+      </div></div>
+      <div class="fix"><b>怎么修：</b>把批量删除的路由放到单条删除之前；或者换成不会冲突的路径。</div>
+      <div class="chips"><span class="chip">影响：功能已失效</span><span class="chip">难度：极低</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">C2</span>
+      <h3>失败的告警，一条都不会重试，还会被永久丢掉</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        重试函数先把“失败列表”复制一份，然后清空原列表，接着却去遍历那个已经被清空的列表。
+        所以每 30 秒跑一次，一次都没重试，而且之前攒下的失败告警在这一刻被永久清除。数据库抖一下，那段时间的告警就没了。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>Fastapi/services/alert_monitor.py:659</code> ·
+        <code>Fastapi/services/alert_monitor.py:696</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>遍历那个副本；补一条测试：造 2 条失败告警，断言重试后库里有 2 行。</div>
+      <div class="chips"><span class="chip">影响：告警丢失</span><span class="chip">难度：极低</span><span class="chip">今天可完成</span></div>
+    </article>
+
+    <article class="card red">
+      <span class="idx">C3</span>
+      <h3>一个填错的长度，能让配置工具卡死</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        字符串长度没有上限校验。填 <code>2000000000</code>，校验函数会真的去循环 10 亿次来算重叠地址。
+        界面直接假死，而且这个过程不会被异常捕获，只能杀进程。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>configuration/models.py:28</code> ·
+        <code>configuration/validate.py:102-111</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>长度限制在 1–65535；范围检查失败就跳过重叠扫描；加一条“10 亿长度必须在 1 秒内返回错误”的测试。</div>
+      <div class="chips"><span class="chip">影响：界面卡死</span><span class="chip">难度：低</span><span class="chip">今天可完成</span></div>
+    </article>
+  </section>
+
+  <!-- ================= P1 ================= -->
+  <section id="p1">
+    <div class="sec-head">
+      <div class="sec-badge amber">~</div>
+      <h2 class="sec-title">第二类：会卡、会慢、跑久了会停</h2>
+    </div>
+    <p class="sec-sub">
+      这些问题平时看不出来，数据一多、跑的时间一长就会集中爆发。
+    </p>
+
+    <article class="card amber">
+      <span class="idx">P1-1</span>
+      <h3>报表是“并发互相踩”，而且会阻塞整个后端</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        日报的 PDF 和 CSV 被安排在同一个时间点，它们共用一个“输出目录”变量，谁后结束谁把目录清空 —— 另一个的备份就静默丢了。
+        生成报表时还会把整个后端卡住，期间所有接口（包括健康检查）都超时。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>Fastapi/services/report_scheduler.py:2099/2158</code> ·
+        <code>Fastapi/api/reports.py:1278</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>输出目录改成参数传递，不要放成全局状态；耗时生成放到线程里跑；PDF 和 CSV 错开时间。</div>
+      <div class="chips"><span class="chip">影响：报表缺失 + 接口超时</span><span class="chip">难度：中</span></div>
+    </article>
+
+    <article class="card amber">
+      <span class="idx">P1-2</span>
+      <h3>采集是“一个点一个点读”，一台设备不响应会拖死全部</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        40 个寄存器挨个发请求，没有合并，也没有给单台设备设总超时。
+        配置写的是 0.1 秒采一次，实际根本做不到；一台设备端口通但协议不响应，每点重试 2 次 ×1 秒，能把这轮采集拖到一分多钟，9 台一起等。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_collector/modbus_client.py:485-524</code> ·
+        <code>ModbusToDB/modbus_collector/main.py:650</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>相邻寄存器合并成块读（系统里已有现成实现）；每台设备加超时；失败按设备退避，不要满速重连。</div>
+      <div class="chips"><span class="chip">影响：采集停摆</span><span class="chip">难度：中</span></div>
+    </article>
+
+    <article class="card amber">
+      <span class="idx">P1-3</span>
+      <h3>去重缓存里有一段“只写不读”的数据，还在每周期深拷贝</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        每个寄存器维护了 1000 条历史值，但程序从来不看它。界面默认值还是 1000，上限 1 万。
+        更浪费的是：每个采集周期都把这堆数据整个复制一遍。10 次/秒、9 台设备、每台 40 点，CPU 和内存都会被打满。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_collector/processing/deduplication.py:203/217</code> ·
+        <code>ModbusToDB/modbus_collector/main.py:645</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>删掉这段历史缓存；确实需要就只存最小值/最大值/最后值三个标量；快照改窄。</div>
+      <div class="chips"><span class="chip">影响：采集中断</span><span class="chip">难度：低</span></div>
+    </article>
+
+    <article class="card amber">
+      <span class="idx">P1-4</span>
+      <h3>4 条告警规则里有 3 条永远不会触发</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        两条引用了根本不存在的指标名；缓冲队列那两条依赖的指标，代码里没有任何地方给它赋值，恒为 0。
+        所以监控大屏“全绿”不代表正常，只代表规则是哑的。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/alert_rules.yml:30</code> ·
+        <code>ModbusToDB/alert_rules.yml:3-20</code> ·
+        <code>ModbusToDB/modbus_collector/monitoring/prometheus.py:259</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>把指标名对齐，或者删掉无效规则；给指标加一条“必须被赋值”的测试；不要用改私有字段的方式改计数器。</div>
+      <div class="chips"><span class="chip">影响：故障无告警</span><span class="chip">难度：低</span></div>
+    </article>
+
+    <article class="card amber">
+      <span class="idx">P1-5</span>
+      <h3>批号会跳号，也会被“任意下降”误判成新批</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        批号保存和生成用的是两把不同的锁，中间可能保存了“序号已 +1、批号还是旧的”这种半截状态，重启后就会跳过一个批号。
+        另外“重置条件”里有一段逻辑：只要读数往下掉就开新批 —— 0.1 秒采样下能瞬间生成几百个批号。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>ModbusToDB/modbus_collector/processing/batch.py:95-100</code> ·
+        <code>ModbusToDB/modbus_collector/processing/batch.py:601-618</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>生成和保存用同一把锁；删掉“任意下降即新批”的兜底，改成显式配置项；外部重置基线纳入持久化结构。</div>
+      <div class="chips"><span class="chip">影响：批号混乱</span><span class="chip">难度：中</span></div>
+    </article>
+
+    <article class="card amber">
+      <span class="idx">P1-6</span>
+      <h3>前端：一次拉一整天数据，表格还全量渲染</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        产线页每 30 秒查一次“今天 0 点到 24 点”，后端看到有时间范围就把条数上限去掉了。
+        1 秒采样就是 8 万多行，全部传到浏览器再全部渲染。开 8 个产线页就是 8 份。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>Fastapi/api/production.py:525</code> ·
+        <code>ModbusToWeb/vue-vben-admin-5.5.9/apps/web-ele/src/views/production/space-pouch/pbp/index.vue:841</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>后端强制上限并返回总数；前端加分页或服务端聚合；表格改虚拟滚动。</div>
+      <div class="chips"><span class="chip">影响：页面卡死</span><span class="chip">难度：中</span></div>
+    </article>
+
+    <article class="card amber">
+      <span class="idx">P1-7</span>
+      <h3>三道自动检查，其实一道都没生效</h3>
+      <div class="row"><div class="k">人话</div><div class="v">
+        代码检查的 GitHub Actions 放在了子目录，GitHub 不会执行；文档同步脚本判断路径时少了前缀，永远说“没有变化”；
+        提交前钩子文件存在，但从来没安装过。
+        而且契约检查根本不比对数据库地址 —— 现在两端已经一个写 <code>localhost</code>、一个写 <code>192.0.2.128</code>。
+      </div></div>
+      <div class="row"><div class="k">证据</div><div class="v">
+        <code>modbus_project/.github/workflows/modbus-doc-sync.yml</code> ·
+        <code>ModbusToDB/tools/check_docs_sync.py:88</code> ·
+        <code>modbus_project/lefthook.yml</code> ·
+        <code>Fastapi/db_query_config.json:7</code>
+      </div></div>
+      <div class="fix"><b>怎么修：</b>把工作流移到仓库根目录；路径加 <code>--relative</code>；真正执行 <code>lefthook install</code>；契约检查加上数据库端点比对。</div>
+      <div class="chips"><span class="chip">影响：无人守契约</span><span class="chip">难度：低</span></div>
+    </article>
+  </section>
+
+  <!-- ================= P2 ================= -->
+  <section id="p2">
+    <div class="sec-head">
+      <div class="sec-badge blue">·</div>
+      <h2 class="sec-title">第三类：现在不疼，以后很贵</h2>
+    </div>
+    <p class="sec-sub">
+      这些问题不会立刻出事，但会让你“每改一个地方，都要改八遍”。
+    </p>
+
+    <details open>
+      <summary>4 个长期债务，建议排期处理</summary>
+      <div class="inner">
+        <article class="card blue">
+          <span class="idx">P2-1</span>
+          <h3>两套配置系统并行，互相不知道对方</h3>
+          <div class="row"><div class="k">人话</div><div class="v">
+            <code>configuration/</code> 和 <code>system_config/</code> 各有一套数据模型、版本号、锁文件和历史目录。
+            同一个现场可以被两个界面同时改，各自的修订号各涨各的，谁也看不见谁。
+          </div></div>
+          <div class="fix"><b>怎么修：</b>先明确“哪一套是唯一真相”，在文档里写死；把公共的读写/加锁抽出来共用；在合并之前不要两边同时写同一现场。</div>
+        </article>
+
+        <article class="card blue">
+          <span class="idx">P2-2</span>
+          <h3>8 个产线页面是复制粘贴出来的，已经开始长歪</h3>
+          <div class="row"><div class="k">人话</div><div class="v">
+            8 个页面加起来 1.6 万行，几乎逐字重复。现在已经有差异：同一列有的叫“合计质量”、有的叫“合计重量”，图表颜色和调参逻辑也不一致。
+            意味着上面任何一个修法，都要改 8 遍。
+          </div></div>
+          <div class="fix"><b>怎么修：</b>抽一个“产线监控”公共模块 + 一个表格组件，8 个页面只留配置差异。</div>
+        </article>
+
+        <article class="card blue">
+          <span class="idx">P2-3</span>
+          <h3>打包不可复现，还带着运行态文件</h3>
+          <div class="row"><div class="k">人话</div><div class="v">
+            Python 版本只有下限没有上限、依赖全是“大于等于”、锁文件绑的是国内镜像；
+            批号状态文件、备份配置、日志都被 Git 跟踪。换台机器打包，结果可能不一样；回滚一次，旧批号会复活。
+          </div></div>
+          <div class="fix"><b>怎么修：</b>固定 Python 版本、依赖精确锁定、把构建工具移出运行时依赖；把状态文件和备份移出版本库并加白名单。</div>
+        </article>
+
+        <article class="card blue">
+          <span class="idx">P2-4</span>
+          <h3>测试很努力，但绕开了真正会出事的路径</h3>
+          <div class="row"><div class="k">人话</div><div class="v">
+            采集内核有 26 个以上回归测试，配置核心也有，但主配置程序 <code>Modbus_Tool.py</code> 一个测试都没有。
+            更关键的是：测试用 <code>setText</code> 直接改表格，而真人是在单元格编辑器里提交 —— B1 那个备注列的问题，正好在测试覆盖之外。
+          </div></div>
+          <div class="fix"><b>怎么修：</b>补三类离线测试：备注列映射、采集启动重入、配置文件格式校验；UI 测试走真实编辑提交路径。</div>
+        </article>
+      </div>
+    </details>
+  </section>
+
+  <!-- ================= 修复顺序 ================= -->
+  <section id="plan">
+    <div class="sec-head">
+      <div class="sec-badge blue">→</div>
+      <h2 class="sec-title">怎么修：按这个顺序，不要一次全改</h2>
+    </div>
+    <p class="sec-sub">
+      每一批都能单独验证、单独回滚。先止住错值和越权，再谈重构。
+    </p>
+
+    <div class="plan">
+      <div class="plan-row">
+        <div class="when">第 1 批<br>今天</div>
+        <div class="what">
+          删掉所有硬编码凭据；所有业务接口挂鉴权；跨域收白名单；删 <code>eval</code>；三处路径穿越加校验。
+        </div>
+        <div class="how">
+          验证：不登录请求应返回 401；用带引号的时间参数请求应返回 400；仓库里搜不到生产口令。
+        </div>
+      </div>
+      <div class="plan-row">
+        <div class="when">第 2 批<br>1–2 天</div>
+        <div class="what">
+          备注列改第 10 列并清洗旧配置；保存配置改成“合并”语义；文件下拉加白名单；模拟器 THF 长度迁移；告警重试改遍历副本。
+        </div>
+        <div class="how">
+          验证：新增一条备注能落盘；保存后数据库账号不变；加载模拟器配置能报出重叠；造 2 条失败告警能重试成功。
+        </div>
+      </div>
+      <div class="plan-row">
+        <div class="when">第 3 批<br>3–5 天</div>
+        <div class="what">
+          查询加条数上限；累计量回绕与首帧处理；表名冲突拒绝启动；类型变更先预检；长度校验加上界；前端表格分页。
+        </div>
+        <div class="how">
+          验证：带时间范围的请求返回行数不超过上限；把 INT16 改成 FLOAT32 会被拒绝并保留旧配置；10 亿长度 1 秒内报错。
+        </div>
+      </div>
+      <div class="plan-row">
+        <div class="when">第 4 批<br>结构</div>
+        <div class="what">
+          抽前端公共模块；报表调度去掉共享状态、改线程执行、关闭连接；修好 CI 与提交钩子；契约检查加数据库端点。
+        </div>
+        <div class="how">
+          验证：前端类型检查与构建通过；故意改一端数据库 IP，契约检查必须失败。
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <b>不建议现在做的两件事：</b><br>
+      一是立刻合并两套配置系统；二是重写 8 个前端页面。<br>
+      在错值还没止住之前做重构，你无法判断“重构有没有改变行为”，也无法判断数据是原来就错还是重构改错。
+    </div>
+  </section>
+
+  <!-- ================= 关系图 ================= -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-badge blue">图</div>
+      <h2 class="sec-title">五个部分是怎么连起来的</h2>
+    </div>
+    <p class="sec-sub">
+      红色标的是“契约断裂点”：两边对同一件事的理解不一致，而且没有程序在检查。
+    </p>
+
+    <figure class="figure">
+      <svg viewBox="0 0 900 570" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五子系统数据流与断裂点">
+        <defs>
+          <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/>
+          </marker>
+          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+          </marker>
+        </defs>
+
+        <text x="20" y="26" font-size="15" font-weight="700" fill="#2d3748">① 配置层：谁说了算</text>
+        <rect x="20" y="38" width="860" height="104" rx="12" fill="#eef1f6" stroke="#b8c2d0" stroke-dasharray="5 4"/>
+
+        <rect x="38" y="56" width="252" height="70" rx="9" fill="#fff" stroke="#718096"/>
+        <text x="54" y="80" font-size="14" font-weight="700" fill="#1a202c">统一配置工作台</text>
+        <text x="54" y="102" font-size="12" fill="#4a5568">母表 + 草稿 + 发布审计</text>
+        <text x="54" y="119" font-size="11.5" fill="#c0392b">长度无上限 → 卡死</text>
+
+        <rect x="310" y="56" width="252" height="70" rx="9" fill="#fff" stroke="#718096"/>
+        <text x="326" y="80" font-size="14" font-weight="700" fill="#1a202c">旧四端 JSON</text>
+        <text x="326" y="102" font-size="12" fill="#4a5568">采集 / 查询 / 报表 / 阈值</text>
+        <text x="326" y="119" font-size="11.5" fill="#c0392b">保存丢账号密码</text>
+
+        <rect x="582" y="56" width="280" height="70" rx="9" fill="#fff" stroke="#718096"/>
+        <text x="598" y="80" font-size="14" font-weight="700" fill="#1a202c">契约检查 / 自动门禁</text>
+        <text x="598" y="102" font-size="12" fill="#4a5568">字段与产线映射比对</text>
+        <text x="598" y="119" font-size="11.5" fill="#c0392b">不查数据库端点 · 三道都未生效</text>
+
+        <text x="20" y="190" font-size="15" font-weight="700" fill="#2d3748">② 运行层：数据怎么流</text>
+        <rect x="20" y="202" width="860" height="146" rx="12" fill="#ebf4fb" stroke="#9cc3e0" stroke-dasharray="5 4"/>
+
+        <rect x="30" y="220" width="160" height="108" rx="9" fill="#fff" stroke="#3182ce"/>
+        <text x="46" y="244" font-size="14" font-weight="700" fill="#1a365d">Modbus 模拟器</text>
+        <text x="46" y="266" font-size="12" fill="#4a5568">9 条产线</text>
+        <text x="46" y="285" font-size="11.5" fill="#c0392b">长度单位不同</text>
+        <text x="46" y="303" font-size="11.5" fill="#c0392b">slave_id 被忽略</text>
+        <text x="46" y="321" font-size="11.5" fill="#c0392b">可双实例同端口</text>
+
+        <rect x="260" y="220" width="170" height="108" rx="9" fill="#fff" stroke="#3182ce"/>
+        <text x="276" y="244" font-size="14" font-weight="700" fill="#1a365d">ModbusToDB</text>
+        <text x="276" y="266" font-size="11.5" fill="#4a5568">采集 · 去重 · 批号</text>
+        <text x="276" y="285" font-size="11.5" fill="#c0392b">逐点读，无设备超时</text>
+        <text x="276" y="303" font-size="11.5" fill="#c0392b">掉线写旧值</text>
+        <text x="276" y="321" font-size="11.5" fill="#c0392b">改类型后写失败</text>
+
+        <rect x="500" y="220" width="130" height="108" rx="9" fill="#fff" stroke="#3182ce"/>
+        <text x="512" y="244" font-size="14" font-weight="700" fill="#1a365d">TDengine</text>
+        <text x="512" y="266" font-size="11.5" fill="#4a5568">每设备一子表</text>
+        <text x="512" y="285" font-size="11.5" fill="#c0392b">表名撞名串表</text>
+        <text x="512" y="303" font-size="11.5" fill="#c0392b">双端地址漂移</text>
+
+        <rect x="700" y="220" width="170" height="108" rx="9" fill="#fff" stroke="#3182ce"/>
+        <text x="716" y="244" font-size="14" font-weight="700" fill="#1a365d">FastAPI</text>
+        <text x="716" y="266" font-size="11.5" fill="#4a5568">报表 · 告警 · 阈值</text>
+        <text x="716" y="285" font-size="11.5" fill="#c0392b">业务接口不查登录</text>
+        <text x="716" y="303" font-size="11.5" fill="#c0392b">eval + SQL 拼接</text>
+        <text x="716" y="321" font-size="11.5" fill="#c0392b">报表路径穿越</text>
+
+        <text x="20" y="386" font-size="15" font-weight="700" fill="#2d3748">③ 展示层：人看到的</text>
+        <rect x="20" y="398" width="860" height="88" rx="12" fill="#eef8f1" stroke="#a8d5b5" stroke-dasharray="5 4"/>
+        <rect x="695" y="404" width="180" height="76" rx="9" fill="#fff" stroke="#38a169"/>
+        <text x="711" y="428" font-size="14" font-weight="700" fill="#1c4532">Vue 前端</text>
+        <text x="711" y="448" font-size="11.5" fill="#c0392b">v-html 注入 · 全量渲染</text>
+        <text x="711" y="467" font-size="11.5" fill="#c0392b">8 份复制页</text>
+
+        <!-- 连线 -->
+        <path d="M110,202 L110,142" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="4 3" fill="none" marker-end="url(#ar)"/>
+        <path d="M345,202 L345,142" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="4 3" fill="none" marker-end="url(#ar)"/>
+        <path d="M785,142 L785,202" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="4 3" fill="none" marker-end="url(#ar)"/>
+        <text x="122" y="178" font-size="11.5" fill="#c0392b">配置下发</text>
+
+        <path d="M190,274 L260,274" stroke="#2b6cb0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+        <text x="197" y="266" font-size="11.5" fill="#2b6cb0">Modbus TCP</text>
+        <path d="M430,274 L500,274" stroke="#2b6cb0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+        <text x="446" y="266" font-size="11.5" fill="#2b6cb0">SQL 写</text>
+        <path d="M630,274 L700,274" stroke="#2b6cb0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+        <text x="647" y="266" font-size="11.5" fill="#2b6cb0">SQL 读</text>
+        <path d="M785,328 L785,404" stroke="#2f855a" stroke-width="2" fill="none" marker-end="url(#a)"/>
+        <text x="795" y="376" font-size="11.5" fill="#2f855a">HTTP + JSON</text>
+
+        <text x="20" y="520" font-size="13.5" fill="#4a5568">读法：红色虚线表示“两边理解不一致、且没有程序在检查”。</text>
+        <text x="20" y="544" font-size="13.5" fill="#4a5568">优先级：先补契约检查（让问题可见），再修错值（让数据可信），最后重构（让以后更便宜）。</text>
+      </svg>
+      <figcaption>
+        五个部分不是五个独立项目：配置从最上层下发，数据从左边流到右边，任何一段理解不一致都会让最终页面上的数字变成错的。
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ================= 验证 ================= -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-badge blue">✓</div>
+      <h2 class="sec-title">怎么确认“真的修好了”</h2>
+    </div>
+    <p class="sec-sub">
+      不要只看代码改了没有，要能拿出“修之前失败、修之后通过”的证据。
+    </p>
+
+    <pre><span class="c"># 1. 后端与采集回归</span>
+.venv/Scripts/python.exe -m pytest tests/ -q
+
+<span class="c"># 2. 凭据是否还在源码里（应无输出）</span>
+grep -rn "user\|123456\|{{SECRET" --include=*.py .
+
+<span class="c"># 3. 未登录访问应该被拒绝（期望 401）</span>
+curl -i -X DELETE http://127.0.0.1:8000/api/alerts/1
+
+<span class="c"># 4. 时间参数注入应该被拒绝（期望 400）</span>
+curl -i -X POST http://127.0.0.1:8000/api/reports/export \
+  -H "Content-Type: application/json" \
+  -d "{\"start_time\":\"2024-01-01' OR 1=1 --\",\"end_time\":\"2024-01-02\"}"
+
+<span class="c"># 5. 模拟器配置不得有地址重叠（期望空列表）</span>
+.venv/Scripts/python.exe -c "import json; \
+from analog_data.models import ProductionLine as P; \
+cfg=json.load(open('analog_data/modbus_config.json')); \
+print([l._overlapping_pairs for l in P.from_dict(cfg) if l._overlapping_pairs])"
+
+<span class="c"># 6. 前端类型与构建</span>
+cd ModbusToWeb/vue-vben-admin-5.5.9 &amp;&amp; pnpm typecheck &amp;&amp; pnpm build</pre>
+
+    <div class="note">
+      <b>一条原则：</b>每个修复都配一条“能红能绿”的测试。没有测试的修复，下一个人改回来时你不会知道。
+    </div>
+  </section>
+
+  <footer>
+    覆盖范围：模拟器（<code>analog_data/</code>）、采集入库（<code>ModbusToDB/</code>）、后端（<code>Fastapi/</code>）、前端（<code>ModbusToWeb/vue-vben-admin-5.5.9/apps/web-ele/</code>）、配置工具（<code>config_workbench/</code> · <code>configuration/</code> · <code>system_config/</code>），以及跨项目的 <code>tools/</code>、<code>integrations/</code>、构建与门禁配置。<br>
+    审查方式：只读静态审查，未修改任何源文件，未运行会改变状态的命令。<br>
+    文中行号对应审查时的仓库快照；修复后行号会漂移，请以函数名/关键字搜索定位。
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "a7a1c745ffc1450bae3430c3243adbc0",
+  "name": "xx",
+  "revision": 2,
+  "collector_path": "ModbusToDB/modbus_config.json",
+  "collector": {
+    "version": "2.0",
+    "database": {
+      "ip": "127.0.0.1",
+      "port": 6030,
+      "database": "modbusdb"
+    },
+    "table_merger": {
+      "enabled": false,
+      "merges": []
+    }
+  },
+  "devices": [
+    {
+      "id": "bf31d46a3cc34952815dbd87c49702b2",
+      "properties": {
+        "device_name": "224",
+        "ip": "127.0.0.1",
+        "port": 502,
+        "sample_interval": 1.0,
+        "device_type": "",
+        "location": "",
+        "description": "",
+        "manufacturer": "",
+        "model": "",
+        "group_name": "11",
+        "protocol": "ModbusTCP"
+      },
+      "points": [
+        {
+          "id": "88ff3d603f06404991b0aa43946207e6",
+          "config": {
+            "address": 40001,
+            "name": "11",
+            "type": "INT16",
+            "description": "8t4"
+          },
+          "template_id": null,
+          "template_key": null
+        }
+      ],
+      "original_table": "f_224"
+    }
+  ],
+  "fields": [
+    {
+      "id": "c0c271c029b445cbaa67a05a0540f2ae",
+      "table": "f_224",
+      "name": "ts",
+      "label": "ts",
+      "sql_type": "TIMESTAMP",
+      "point_ids": [],
+      "historical": false,
+      "role": null
+    },
+    {
+      "id": "b482af33455a4765b1ae9b3cdf97aa05",
+      "table": "f_224",
+      "name": "f_11",
+      "label": "8t4",
+      "sql_type": "BIGINT",
+      "point_ids": [
+        "88ff3d603f06404991b0aa43946207e6"
+      ],
+      "historical": false,
+      "role": null
+    }
+  ],
+  "documents": {
+    "Fastapi/db_query_config.json": {
+      "database": {
+        "ip": "127.0.0.1",
+        "port": 6030,
+        "database_name": "modbusdb"
+      },
+      "tables": [],
+      "line_to_sub_table_mapping": {}
+    },
+    "Fastapi/report_config.json": {
+      "version": "2.0",
+      "production_lines": [],
+      "report_contents": {}
+    }
+  },
+  "environments": {
+    "imported": {
+      "devices": {},
+      "database": {},
+      "api_server": {}
+    }
+  },
+  "sources": {},
+  "baseline_fields": {},
+  "baseline_issues": [],
+  "templates": {},
+  "groups": [
+    "11"
+  ]
+}
