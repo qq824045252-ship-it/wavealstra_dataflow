@@ -1,0 +1,123 @@
+{
+  "schema": "wavealstra-config-bundle/v1",
+  "generator_version": "0.1.0",
+  "collector_runtime_requirement": "config-options-20261001",
+  "project_id": "c35b4e9ff7e44f87bf4d63d383d6b366",
+  "project_name": "本机配置工作台预览",
+  "revision": 1,
+  "environment": "imported",
+  "source_sha256": "3fed9406a3c60434f75c13828c50a5e3c0b360cc7290cced3240f150fefbd3aa",
+  "status": "built_not_deployed",
+  "files": {
+    "Fastapi/db_query_config.json": {
+      "sha256": "71a1db96fa57df8eb61b365cf8e1704b4e0ed950364e94b92a75bf0eceec740b",
+      "semantic_sha256": "eabdb920b704ccb0316f293b798571a27bec1b95fbf49730cd7aebf10d8b1955"
+    },
+    "Fastapi/report_config.json": {
+      "sha256": "28a2fa80b2bebe088b468173d50b756a6dd7db07ea616d1197418eded9bc0942",
+      "semantic_sha256": "c95b9ad0690a52ae1d88b4a4b66f5cb28a181a1327146b20488d531021dd670c"
+    },
+    "Fastapi/data_analysis_config.json": {
+      "sha256": "9d62c5074a1597f541314484093f4557cc55c298dee940a676e7ea1658e347bf",
+      "semantic_sha256": "4e81c938e531aa6679cd5ce62cd03d259c29b4e203061a0c614712db19023c72"
+    },
+    "Fastapi/threshold_configs/cp3_threshold.json": {
+      "sha256": "e4ea6a0e373e0bbb9d043220723578f978b82fc0eeaa1f4a0535947fa5136846",
+      "semantic_sha256": "7e3eba3046f7d96a1c2da4aef35157dd863cd41cec60b10e0628470f2f698c6c"
+    },
+    "Fastapi/threshold_configs/cp5_1_threshold.json": {
+      "sha256": "731a111b79dff533eb99288f2a51ca387bcaceaf9b3f51813ccfcdf19ee13387",
+      "semantic_sha256": "c35ab3dab36e1129c43490d8949617173daf7f53a3fd0fb2eeb25e25b630ebcd"
+    },
+    "Fastapi/threshold_configs/cp5_2_threshold.json": {
+      "sha256": "6778b7351b855bede31c55d6eaee8833d78d3767a8c08404e0956ec1daecac2a",
+      "semantic_sha256": "f84b34bd9f1b94471bb3640fcd1d86ddf39b6c6a492307fdb4210bdd1af4779f"
+    },
+    "Fastapi/threshold_configs/cp5_3_threshold.json": {
+      "sha256": "24575c8f83762c0208e16488bd2ab9247618232d0eecffe0d9c440e63952a0d3",
+      "semantic_sha256": "17b258bb0e2bbc17578a297f85c4bcc11f04105a024c47e7fb2b3507ed765a41"
+    },
+    "Fastapi/threshold_configs/pbp_threshold.json": {
+      "sha256": "f79f39cadac9d82fcbb459b3e9092697e3938961e292658fa725c2c296f0c3db",
+      "semantic_sha256": "b9a4a3d9220f76afaa5a8878d9bff23581adf1b0b9c91fc6717e3a8c07767ecf"
+    },
+    "Fastapi/threshold_configs/ssp1_threshold.json": {
+      "sha256": "890d9f286e3a252e4c9330b50458f246b88f690a297120033be3b7116bd2425c",
+      "semantic_sha256": "b49b742f8df61df109c9e07e8f85c533845ac471df00df4a099661f44a03c6d2"
+    },
+    "Fastapi/threshold_configs/ssp2_threshold.json": {
+      "sha256": "0b8252083056b34d06b7a54c70669817a6479a4900a0e569c3dcd04aa055caa7",
+      "semantic_sha256": "28706369b5393dc8097600741c94364452776c6c00cf8308eed9c7648c752aef"
+    },
+    "Fastapi/threshold_configs/thf_threshold.json": {
+      "sha256": "39e4d4b2cc5805604e4a7c085bc2a6efeb9c54cd3b2f8ec630290c4bf9307352",
+      "semantic_sha256": "1e2885052823d4016a4419fda916c101ed0cc139460afc6190b7e43a6680ab98"
+    },
+    "ModbusTool/local_modbus_config.json": {
+      "sha256": "9b0a3f06926bcebcc1b333f938c76f326345b1a03a10d6e87a4dc767f62c6d16",
+      "semantic_sha256": "e8438a76226503cd1d8c22665a7c681cbf829b18b925a769c49ec76b6e863c5c"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/cp5_1",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/cp5_2",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/cp5_3",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/cp3",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/ssp1",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/ssp2",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/pbp1",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/thf",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "schema_change",
+      "path": "tables/pbp",
+      "message": "入库结构或顺序有变化，发布前需要数据库兼容检查"
+    },
+    {
+      "level": "WARN",
+      "code": "historical_report",
+      "path": "Fastapi/report_config.json/pbp_merged",
+      "message": "保留未绑定当前查询表的历史报表配置"
+    }
+  ]
+}

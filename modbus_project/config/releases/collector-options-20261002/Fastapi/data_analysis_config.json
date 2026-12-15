@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-02-11T18:39:06.274775",
+  "basic": {
+    "title": "数据统计报表",
+    "template": "",
+    "enable_pdf": true
+  },
+  "data_scope": {
+    "range_mode": "today",
+    "start_date": "",
+    "end_date": ""
+  },
+  "production_lines": [
+    "cp3",
+    "cp5_1",
+    "cp5_2",
+    "cp5_3",
+    "pbp",
+    "ssp1",
+    "ssp2",
+    "thf",
+    "alerts",
+    "system_monitor",
+    "modbus_monitor"
+  ],
+  "report": {
+    "include_summary": true,
+    "include_line_summary": true,
+    "include_batch_detail": true,
+    "summary_fields": [],
+    "batch_fields": []
+  },
+  "formatting": {
+    "date_format": "YYYY-MM-DD HH:mm:ss",
+    "empty_placeholder": "--",
+    "number_precision": 2
+  },
+  "alerts": {
+    "enabled": true,
+    "warning_color": "#ff9800",
+    "critical_color": "#f44336"
+  },
+  "layout": {
+    "page_size": "A4",
+    "orientation": "portrait",
+    "font_family": "Microsoft YaHei"
+  }
+}
