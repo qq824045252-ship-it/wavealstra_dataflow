@@ -40,3 +40,7 @@ desktop.ini
 
 # 本机项目运行产物（1.3GB+，可重建，不入库）
 /modbus_project/config/projects/
+
+# 本机敏感文件（不入库）
+ssh.json
+*.bundle
